@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HyperFrames Portfolio Composition</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Arial, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: #050307;
+      }
+
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 82% 16%, rgba(255, 119, 231, 0.28), transparent 0 25%),
+          radial-gradient(circle at 18% 76%, rgba(99, 251, 199, 0.22), transparent 0 23%),
+          linear-gradient(135deg, #07040b, #16081f 52%, #050307);
+        color: #f2f0e8;
+      }
+
+      .grain {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        background-size: 84px 84px;
+        mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.28));
+      }
+
+      .spark {
+        position: absolute;
+        border-radius: 999px;
+        background: #c767ff;
+        box-shadow: 0 0 70px rgba(174, 39, 222, 0.9);
+      }
+
+      .spark.one {
+        left: 232px;
+        top: 198px;
+        width: 38px;
+        height: 38px;
+        background: #63fbc7;
+      }
+
+      .spark.two {
+        right: 298px;
+        top: 238px;
+        width: 24px;
+        height: 24px;
+      }
+
+      .spark.three {
+        left: 970px;
+        bottom: 208px;
+        width: 30px;
+        height: 30px;
+        background: #ffe86b;
+      }
+
+      .burst {
+        position: absolute;
+        left: 56%;
+        top: 50%;
+        width: 640px;
+        height: 640px;
+        border-radius: 50%;
+        border: 1px solid rgba(199, 103, 255, 0.42);
+        transform: translate(-50%, -50%);
+        box-shadow:
+          inset 0 0 90px rgba(199, 103, 255, 0.14),
+          0 0 90px rgba(99, 251, 199, 0.12);
+      }
+
+      .title {
+        position: absolute;
+        left: 118px;
+        bottom: 144px;
+        max-width: 760px;
+        font-size: 112px;
+        font-weight: 650;
+        line-height: 0.9;
+        letter-spacing: -0.08em;
+      }
+
+      .subtitle {
+        position: absolute;
+        left: 126px;
+        bottom: 82px;
+        font-size: 32px;
+        color: rgba(242, 240, 232, 0.52);
+        letter-spacing: -0.02em;
+      }
+
+      .label {
+        position: absolute;
+        right: 112px;
+        top: 92px;
+        border: 1px solid rgba(199, 103, 255, 0.42);
+        border-radius: 999px;
+        padding: 18px 30px;
+        background: rgba(174, 39, 222, 0.12);
+        color: #c767ff;
+        font-size: 28px;
+      }
+
+      .rail {
+        position: absolute;
+        right: 118px;
+        bottom: 112px;
+        display: grid;
+        gap: 22px;
+      }
+
+      .rail span {
+        display: block;
+        width: 310px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 999px;
+        padding: 18px 24px;
+        color: rgba(242, 240, 232, 0.58);
+        font-size: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="portfolio-hyperframes" data-start="0" data-width="1920" data-height="1080">
+      <div class="grain"></div>
+      <div id="motion-orbit" class="burst clip" data-start="0" data-duration="6" data-track-index="0"></div>
+      <div id="motion-spark-mint" class="spark one clip" data-start="0.2" data-duration="5.8" data-track-index="1"></div>
+      <div id="motion-spark-violet" class="spark two clip" data-start="0.5" data-duration="5.5" data-track-index="2"></div>
+      <div id="motion-spark-yellow" class="spark three clip" data-start="0.8" data-duration="5.2" data-track-index="3"></div>
+
+      <div id="format-label" class="label clip" data-start="0" data-duration="6" data-track-index="4">HTML-to-Video</div>
+      <h1 id="hero-title" class="title clip" data-start="0" data-duration="6" data-track-index="5">HyperFrames for Suki</h1>
+      <p id="hero-subtitle" class="subtitle clip" data-start="0.35" data-duration="5.65" data-track-index="6">
+        Write HTML. Preview motion. Render video.
+      </p>
+
+      <div id="workflow-rail" class="rail clip" data-start="1" data-duration="5" data-track-index="7">
+        <span>01 Composition</span>
+        <span>02 Seekable timeline</span>
+        <span>03 MP4 render</span>
+      </div>
+
+      <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.from(".burst", { scale: 0.72, opacity: 0, duration: 1.1, ease: "power4.out" }, 0);
+        tl.to(".burst", { rotate: 28, duration: 6, ease: "none" }, 0);
+        tl.from(".label", { y: -36, opacity: 0, duration: 0.9, ease: "power3.out" }, 0.15);
+        tl.from(".title", { y: 86, opacity: 0, duration: 1.1, ease: "power4.out" }, 0.35);
+        tl.from(".subtitle", { y: 42, opacity: 0, duration: 0.9, ease: "power3.out" }, 0.65);
+        tl.from(".rail span", { x: 92, opacity: 0, stagger: 0.16, duration: 0.75, ease: "power3.out" }, 1.05);
+        tl.to(".spark.one", { x: 980, y: 520, scale: 2.8, duration: 6, ease: "none" }, 0);
+        tl.to(".spark.two", { x: -640, y: 260, scale: 2, duration: 6, ease: "none" }, 0);
+        tl.to(".spark.three", { x: 360, y: -530, scale: 2.4, duration: 6, ease: "none" }, 0);
+        tl.to(".title", { opacity: 0.88, duration: 0.8, ease: "power2.inOut" }, 5.2);
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["portfolio-hyperframes"] = tl;
+      </script>
+    </div>
+  </body>
+</html>

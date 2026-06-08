@@ -1,0 +1,2994 @@
+{
+  "source": {
+    "name": "EvoLink GPT Image 2 Prompts",
+    "url": "https://evolink.ai/zh/gpt-image-2-prompts",
+    "capturedAt": "2026-06-04T13:46:58.079Z"
+  },
+  "count": 85,
+  "categories": [
+    "Character Design",
+    "Community Showcase",
+    "Marketing Visuals",
+    "Portraits",
+    "Posters",
+    "Product Photography",
+    "UI Mockups"
+  ],
+  "items": [
+    {
+      "id": "adventure-character-design-sheet",
+      "title": "冒险角色设计稿",
+      "sourceTitle": "冒险角色设计稿",
+      "category": "Character Design",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "character sheet",
+        "game art",
+        "concept design"
+      ],
+      "summary": "完整角色设计稿 prompt：包含正面/侧面/背面三视图、表情网格、装备拆解、色板和世界观缩略图。",
+      "prompt": "Create a detailed character design sheet for \"Lira\", a young female explorer-mechanic-inventor who travels across frozen lands in search of forgotten technology. Include front, side, and back turnaround views showing her full outfit: olive-green fur-lined parka with hood, golden knit scarf, brown utility belt with brass buckle, cargo pants, and insulated boots. Add a row of six facial expressions (default, happy, determined, surprised, angry, sad). Include an equipment breakdown section showing gloves, tool pouch, belt and buckle, and boots as separate items. Add a warm earth-tone color palette strip, three silhouette poses, and a small \"World\" thumbnail showing a snowy mountain village. Clean off-white background, thin layout guides, semi-realistic painterly illustration style with soft lighting and visible brushwork.",
+      "whyItWorks": [
+        "It names the character and defines a backstory, giving the model enough context to design cohesively.",
+        "It requests specific layout sections (turnaround, expressions, equipment, palette, world) which keeps the output structured.",
+        "The constrained color direction and illustration style prevent the result from looking generic or over-rendered."
+      ],
+      "variables": [
+        "character name and role",
+        "outfit details",
+        "environment theme",
+        "illustration style"
+      ],
+      "tips": [
+        "If text labels come out garbled, remove the label requests and add them in post-production.",
+        "Reduce the number of layout sections if the model starts merging panels together."
+      ],
+      "mediaAlt": "GPT Image 2 adventure character design sheet with turnaround views and equipment breakdown",
+      "mediaUrl": "https://pub-e1dc3561f27d41a4b14b346813c0a4fc.r2.dev/2026/04/317607c84c0f.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/adventure-character-design-sheet",
+      "image": "/prompt-library/images/001-adventure-character-design-sheet.jpg",
+      "imageBytes": 1232892
+    },
+    {
+      "id": "japanese-team-analysis-infographic",
+      "title": "日文团队成员分析信息图",
+      "sourceTitle": "日文团队成员分析信息图",
+      "category": "UI Mockups",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "infographic",
+        "Japanese text",
+        "data visualization"
+      ],
+      "summary": "生成可爱日式团队成员能力分析信息图的 prompt，包含雷达图、柱状图和性格特征拆解。",
+      "prompt": "Create a Japanese-language infographic titled \"うちの部署のメンバー スペック分析\" (Our Department Member Spec Analysis) with subtitle \"個性豊かなプロ集団（たぶん）\". Layout as a 2x3 grid of six member cards on a clean white background with pastel accents and star decorations. Each card features a cute chibi-style cartoon avatar and includes: member name and role in Japanese, a radar chart or bar chart showing their stats, bullet-point strengths and weaknesses in Japanese. Add a summary section at the bottom with overall team evaluation, a team compatibility graph placeholder, and a final takeaway note. Cheerful office illustration style, soft rounded UI elements, kawaii aesthetic, highly legible Japanese typography, no watermark.",
+      "whyItWorks": [
+        "It specifies exact Japanese text content, which GPT Image 2 handles well for structured layouts.",
+        "The grid format with repeated card structure helps the model maintain consistency across all six entries.",
+        "Mixing data visualization elements (radar charts, bar graphs) with cute illustrations creates a visually engaging result."
+      ],
+      "variables": [
+        "number of team members",
+        "chart types",
+        "language",
+        "illustration style"
+      ],
+      "tips": [
+        "If some Japanese characters render incorrectly, simplify to shorter labels or use katakana instead of kanji.",
+        "Reduce to a 2x2 grid (4 members) if the 2x3 layout gets too crowded."
+      ],
+      "mediaAlt": "GPT Image 2 Japanese team member analysis infographic with radar charts and cute avatars",
+      "mediaUrl": "https://pub-e1dc3561f27d41a4b14b346813c0a4fc.r2.dev/2026/04/af4da993164f.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/japanese-team-analysis-infographic",
+      "image": "/prompt-library/images/002-japanese-team-analysis-infographic.jpg",
+      "imageBytes": 923752
+    },
+    {
+      "id": "sci-fi-movie-teaser-poster",
+      "title": "科幻电影预告海报",
+      "sourceTitle": "科幻电影预告海报",
+      "category": "Posters",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "movie poster",
+        "sci-fi",
+        "cinematic"
+      ],
+      "summary": "电影级科幻预告海报 prompt：一个孤独身影伫立在巨大的数字档案库前，营造神秘感与宏大尺度。",
+      "prompt": "Create a cinematic sci-fi movie teaser poster in 16:9 landscape format. A lone woman stands in silhouette at the center, viewed from behind, facing an enormous cubic chamber filled with thousands of glowing holographic screens and data panels stretching in every direction. The screens display fragments of landscapes, cities, galaxies, and abstract data. A bright golden-white light source emanates from the center of the chamber, casting volumetric rays and lens flare. The title \"INVENTOR\" is displayed in wide-spaced uppercase serif typography at the bottom center. Below it, the tagline \"DISCOVERY IS JUST THE BEGINNING\" in smaller caps, and \"COMING SOON\" at the very bottom. Dark moody atmosphere, deep blues and warm amber highlights, photorealistic lighting, epic sense of scale, no other characters visible.",
+      "whyItWorks": [
+        "The silhouette-against-light composition is a proven poster formula that GPT Image 2 executes well.",
+        "Specifying the title text, tagline, and layout position gives the model clear typographic direction.",
+        "The contrast between the small human figure and the massive digital space creates natural visual drama."
+      ],
+      "variables": [
+        "movie title",
+        "tagline",
+        "color mood",
+        "environment type"
+      ],
+      "tips": [
+        "If the title text renders poorly, generate without text first and overlay it in post.",
+        "Try portrait orientation for a more traditional movie poster format."
+      ],
+      "mediaAlt": "GPT Image 2 sci-fi movie teaser poster with silhouette figure in holographic data chamber",
+      "mediaUrl": "https://pub-e1dc3561f27d41a4b14b346813c0a4fc.r2.dev/2026/04/5c9182e58d01.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/sci-fi-movie-teaser-poster",
+      "image": "/prompt-library/images/003-sci-fi-movie-teaser-poster.jpg",
+      "imageBytes": 1539565
+    },
+    {
+      "id": "chinese-fantasy-epic-movie-poster",
+      "title": "中国奇幻史诗电影海报",
+      "sourceTitle": "中国奇幻史诗电影海报",
+      "category": "Posters",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "movie poster",
+        "Chinese cinema",
+        "fantasy epic"
+      ],
+      "summary": "中国奇幻大片电影海报 prompt：群像头像构图、神秘古代建筑和完整院线制作信息排版。",
+      "prompt": "Create a horizontal Chinese blockbuster movie poster for a fantasy adventure film titled \"天机启明\" with subtitle \"失落的文明\". The poster features a dramatic ensemble cast composition: five to six realistic character headshots arranged in a layered pyramid formation, with the two leads (a rugged long-haired warrior and a stern older man with glasses) prominent in the center. Behind them, a glowing ancient tower emits golden circular energy rings against a dramatic sky. The left side shows burning ruins, the right side shows traditional Chinese architecture. The title \"天机启明\" is rendered in large stylized golden Chinese calligraphy at the bottom center, with the subtitle below. Include theatrical release information: \"2025 大年初一\", format badges (3D, CINITY, IMAX, Dolby Cinema, Dolby Atmos), director and producer credits in small Chinese text along the sides. Dark cinematic color grading with warm amber highlights and deep teal shadows, photorealistic face rendering, epic scale composition.",
+      "whyItWorks": [
+        "It describes exact poster composition rules (cast arrangement, title placement, credit layout) that match real Chinese theatrical poster conventions.",
+        "The level of detail in text elements (format badges, credits, release date) pushes GPT Image 2 to produce a believable industry-grade output.",
+        "Specifying lighting direction and color grading ensures the result feels cinematic rather than illustrative."
+      ],
+      "variables": [
+        "movie title",
+        "cast description",
+        "genre elements",
+        "release date"
+      ],
+      "tips": [
+        "Chinese character rendering can be inconsistent — generate multiple times and pick the best text output.",
+        "If the credits section is too messy, omit it from the prompt and add in post-production."
+      ],
+      "mediaAlt": "GPT Image 2 Chinese fantasy epic movie poster with ensemble cast and mystical tower",
+      "mediaUrl": "https://pub-e1dc3561f27d41a4b14b346813c0a4fc.r2.dev/2026/04/aaa4441a8666.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/chinese-fantasy-epic-movie-poster",
+      "image": "/prompt-library/images/004-chinese-fantasy-epic-movie-poster.jpg",
+      "imageBytes": 1414074
+    },
+    {
+      "id": "convenience-store-neon-portrait",
+      "title": "Convenience Store Neon Portrait",
+      "sourceTitle": "Convenience Store Neon Portrait",
+      "category": "Portraits",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "editorial",
+        "neon"
+      ],
+      "summary": "A cinematic nightlife portrait with fluorescent convenience-store lighting and colorful neon spill.",
+      "prompt": "35mm film photography with harsh convenience store fluorescent lighting mixed with colorful neon signs from outside, authentic film grain, high contrast, cinematic street editorial style, intimate medium shot, late-night convenience store atmosphere, realistic reflections on glass, natural skin texture, oversized white shirt, black mini skirt, messy high ponytail, seductive but grounded urban portrait energy, no watermark, no text.",
+      "whyItWorks": [
+        "It anchors the image around a highly specific lighting setup, which is crucial for portrait realism.",
+        "The prompt combines environment, wardrobe, mood, and framing in one clear photographic direction.",
+        "Convenience-store neon is visually distinctive and helps the result stand out from generic portraits."
+      ],
+      "variables": [
+        "subject styling",
+        "camera distance",
+        "neon color palette",
+        "store background detail"
+      ],
+      "tips": [
+        "If the portrait gets too glossy, add `natural skin texture` and `subtle imperfections`.",
+        "For a more fashion-editorial result, reinforce `35mm magazine photography`."
+      ],
+      "mediaAlt": "GPT Image 2 convenience store neon portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case1/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/convenience-store-neon-portrait",
+      "image": "/prompt-library/images/005-convenience-store-neon-portrait.jpg",
+      "imageBytes": 145003
+    },
+    {
+      "id": "browser-game-ad-creative-poster",
+      "title": "Browser Game Ad Creative Poster",
+      "sourceTitle": "Browser Game Ad Creative Poster",
+      "category": "Marketing Visuals",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "ad creative",
+        "poster",
+        "campaign"
+      ],
+      "summary": "A polished square ad poster for game, event, course, or launch promotion.",
+      "prompt": "Create a 1:1 promotional poster that feels like it was designed by a professional ad designer. Make it suitable for books, courses, events, or browser-game promotion. Use strong visual hierarchy, polished typography, bold but modern composition, clear callout text blocks, and premium campaign-level finishing.",
+      "whyItWorks": [
+        "It frames the task as real advertising design rather than generic image generation.",
+        "Square composition makes it useful for social and paid-media placements.",
+        "The brief emphasizes hierarchy and conversion-oriented layout."
+      ],
+      "variables": [
+        "campaign topic",
+        "headline language",
+        "color system",
+        "poster ratio"
+      ],
+      "tips": [
+        "If the design feels too plain, add one stronger visual metaphor or hero object.",
+        "For performance ads, ask for clearer CTA hierarchy and pricing blocks."
+      ],
+      "mediaAlt": "GPT Image 2 browser game ad creative poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case10/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/browser-game-ad-creative-poster",
+      "image": "/prompt-library/images/006-browser-game-ad-creative-poster.jpg",
+      "imageBytes": 224734
+    },
+    {
+      "id": "official-character-sheet-jp",
+      "title": "Official Character Sheet",
+      "sourceTitle": "Official Character Sheet",
+      "category": "Character Design",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "character sheet",
+        "concept art",
+        "reference"
+      ],
+      "summary": "A clean concept-art prompt for a professional character sheet with views, expressions, and palette.",
+      "prompt": "Create a professional character sheet based on this character and background, similar to an official setting guide. Include front, side, and back views, expression variations, exploded outfit or equipment details, a color palette, and a short worldbuilding note. Keep the whole composition organized on a clean white background with a diagram-like layout and high-resolution concept art quality.",
+      "whyItWorks": [
+        "It asks for a systemized deliverable, not just a single illustration.",
+        "Multiple views and expressions increase practical reuse value for teams.",
+        "The white-background layout helps the model keep the sheet legible."
+      ],
+      "variables": [
+        "character archetype",
+        "world setting",
+        "equipment breakdown",
+        "sheet ratio"
+      ],
+      "tips": [
+        "If the layout gets too busy, reduce the number of expression variants.",
+        "Mention `clean production art board` if you want a more studio-like sheet."
+      ],
+      "mediaAlt": "GPT Image 2 official character sheet sample",
+      "mediaUrl": "https://cdn.evolink.ai/character_case5/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/official-character-sheet-jp",
+      "image": "/prompt-library/images/007-official-character-sheet-jp.jpg",
+      "imageBytes": 165169
+    },
+    {
+      "id": "vintage-amalfi-travel-poster",
+      "title": "Vintage Amalfi Travel Poster",
+      "sourceTitle": "Vintage Amalfi Travel Poster",
+      "category": "Posters",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "travel poster",
+        "retro illustration",
+        "tourism"
+      ],
+      "summary": "A colorful vintage travel poster with Mediterranean coastline charm and retro print energy.",
+      "prompt": "Modern pencil illustration of a vintage travel poster for the Amalfi Coast, Italy. Panoramic coastal cliff road scene, a classic 1960s white car driving along a curved seaside road, deep blue Mediterranean sea with small sailboats, pastel hillside village, bright blue sky, and lemon tree branches framing the foreground. Warm summer sunlight, bold vibrant colors, retro 1950s travel poster style, screen print texture, hand-drawn contours, and a decorative editorial finish.",
+      "whyItWorks": [
+        "It combines geographic specificity with a recognizable poster genre.",
+        "The scene has clear hero elements: coastline, car, village, sea, and lemons.",
+        "Retro print cues help the output feel designed rather than generic."
+      ],
+      "variables": [
+        "destination",
+        "vehicle type",
+        "season",
+        "poster palette"
+      ],
+      "tips": [
+        "Swap the location to create reusable travel-poster variants.",
+        "If the poster feels flat, add stronger screen-print or risograph texture cues."
+      ],
+      "mediaAlt": "GPT Image 2 vintage Amalfi travel poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case2/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/vintage-amalfi-travel-poster",
+      "image": "/prompt-library/images/008-vintage-amalfi-travel-poster.jpg",
+      "imageBytes": 304743
+    },
+    {
+      "id": "golden-guangzhou-city-goddess-poster",
+      "title": "金色广州城市女神海报",
+      "sourceTitle": "金色广州城市女神海报",
+      "category": "Posters",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "city poster",
+        "fantasy illustration",
+        "Chinese aesthetics"
+      ],
+      "summary": "竖版奇幻城市海报：女神形象与广州天际线通过流动的金色能量融为一体。",
+      "prompt": "Create a vertical fantasy city poster for Guangzhou, China. At the bottom of the composition, a beautiful ethereal woman with flowing white-golden hair holds a bouquet of colorful flowers, eyes closed peacefully. Her long hair transforms into swirling golden energy ribbons that rise upward, carrying glowing particles and sparkles. The golden streams merge into the illuminated Guangzhou skyline at the top, featuring the Canton Tower and modern skyscrapers glowing warmly against a deep black-red night sky. Add the text \"广州·中国\" and \"2026/04/20\" in elegant white typography at the upper right, with \"LIYUE\" as a small credit below. Rich warm golden palette with deep crimson and black contrast, magical realism style, cinematic lighting, vertical 9:16 ratio.",
+      "whyItWorks": [
+        "The visual metaphor of hair transforming into cityscape creates a unique and memorable composition.",
+        "The constrained warm palette (gold, crimson, black) gives it a premium, cohesive feel.",
+        "Mixing a human figure with architectural elements creates emotional connection to the city."
+      ],
+      "variables": [
+        "city name",
+        "landmark buildings",
+        "figure pose",
+        "color palette"
+      ],
+      "tips": [
+        "If the Chinese text renders poorly, generate without text and overlay it in post.",
+        "Swap the city landmarks and name to create variants for other cities."
+      ],
+      "mediaAlt": "GPT Image 2 golden Guangzhou city goddess poster with flowing golden hair merging into skyline",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case11/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/golden-guangzhou-city-goddess-poster",
+      "image": "/prompt-library/images/009-golden-guangzhou-city-goddess-poster.jpg",
+      "imageBytes": 234507
+    },
+    {
+      "id": "anime-snapshot-conversion",
+      "title": "Anime Snapshot Conversion",
+      "sourceTitle": "Anime Snapshot Conversion",
+      "category": "Character Design",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "anime",
+        "character",
+        "image-to-image"
+      ],
+      "summary": "A simple conversion-style prompt for turning an attached image into an anime screenshot.",
+      "prompt": "Show me the attached image as a snapshot from an actual anime. Keep the scene readable and cinematic, with authentic anime lighting, stylized line treatment, clean color blocking, and the feeling of a real frame from a polished TV or film production.",
+      "whyItWorks": [
+        "It is simple, clear, and tied to a very common user intent.",
+        "The model gets enough stylistic direction without being overconstrained.",
+        "It works well as an entry-level image-to-image example."
+      ],
+      "variables": [
+        "anime era",
+        "color grading",
+        "shot type",
+        "background detail"
+      ],
+      "tips": [
+        "Mention the anime genre if you want a clearer result, such as sci-fi, romance, or action.",
+        "Add `single frame from a finished anime scene` if the output feels too much like concept art."
+      ],
+      "mediaAlt": "GPT Image 2 anime snapshot conversion sample",
+      "mediaUrl": "https://cdn.evolink.ai/character_case1/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/anime-snapshot-conversion",
+      "image": "/prompt-library/images/010-anime-snapshot-conversion.jpg",
+      "imageBytes": 98848
+    },
+    {
+      "id": "mecha-girl-sea-city-key-visual",
+      "title": "Mecha Girl Sea-City Key Visual",
+      "sourceTitle": "Mecha Girl Sea-City Key Visual",
+      "category": "Character Design",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "mecha",
+        "key visual",
+        "concept art"
+      ],
+      "summary": "A dramatic key-visual prompt for a mecha girl standing before a derelict sea-city megastructure.",
+      "prompt": "Create a moody key visual of a mecha girl standing on the rusted edge of a tilted steel platform over dark water. She has pale skin, ash-white hair in a high ponytail, matte gunmetal exoskeleton armor, glowing cyan coolant lines, and a massive rail cannon on her shoulder. Behind her, a vast derelict sea-city rises from the ocean in colossal silhouettes, with fog, dead cables, rusted towers, and bruised dusk light. Use cinematic concept-art lighting and a medium-wide shot.",
+      "whyItWorks": [
+        "It gives the model a striking hero character plus an equally strong environment.",
+        "The mix of tech detail and sea-city atmosphere creates memorable worldbuilding.",
+        "The key-visual framing pushes the result toward polished concept art."
+      ],
+      "variables": [
+        "weapon type",
+        "armor material",
+        "city scale",
+        "lighting direction"
+      ],
+      "tips": [
+        "If the background overwhelms the character, ask for a clearer medium-wide hero composition.",
+        "Use one or two signature color accents so the design reads faster."
+      ],
+      "mediaAlt": "GPT Image 2 mecha girl sea-city key visual sample",
+      "mediaUrl": "https://cdn.evolink.ai/character_case7/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/mecha-girl-sea-city-key-visual",
+      "image": "/prompt-library/images/011-mecha-girl-sea-city-key-visual.jpg",
+      "imageBytes": 239268
+    },
+    {
+      "id": "boston-spring-2026-city-poster",
+      "title": "Boston Spring 2026 City Poster",
+      "sourceTitle": "Boston Spring 2026 City Poster",
+      "category": "Posters",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "city poster",
+        "editorial layout",
+        "tourism"
+      ],
+      "summary": "A refined city-poster prompt that turns Boston landmarks into a flowing river-shaped composition.",
+      "prompt": "Create a striking Spring 2026 city poster for Boston with an elegant celebratory mood and a bold contemporary design. On a clean off-white textured background with generous negative space, place a miniature single sculler in the lower-right corner rowing across a narrow ribbon of reflective water. Let the wake curve upward and gradually transform into the Charles River, then into a dreamlike hand-painted panorama of Boston featuring the Back Bay skyline, Beacon Hill brownstones, Acorn Street, Boston Public Garden, Swan Boats, the Zakim Bridge, harbor ferries, and historic brick architecture. Add soft morning fog, golden spring light, subtle crimson and gold festive accents, layered depth, and premium editorial typography that reads \"SPRING 2026\" with a vertical slogan about river, memory, and invention. Vertical poster ratio, polished graphic-design finish.",
+      "whyItWorks": [
+        "It gives the model one strong compositional gesture instead of a generic travel-poster prompt.",
+        "Boston landmarks are specific enough to feel local while still supporting a stylized editorial treatment.",
+        "The negative-space and typography cues help the output feel designed rather than merely illustrative."
+      ],
+      "variables": [
+        "city name",
+        "season",
+        "landmark set",
+        "headline text"
+      ],
+      "tips": [
+        "Swap Boston for another city and keep the same river-to-city structure for reusable poster variants.",
+        "If the poster feels crowded, reduce the number of landmarks and preserve more empty background."
+      ],
+      "mediaAlt": "GPT Image 2 Boston Spring 2026 city poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case1/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/boston-spring-2026-city-poster",
+      "image": "/prompt-library/images/012-boston-spring-2026-city-poster.jpg",
+      "imageBytes": 215701
+    },
+    {
+      "id": "cinematic-minimal-portrait",
+      "title": "Cinematic Minimal Portrait",
+      "sourceTitle": "Cinematic Minimal Portrait",
+      "category": "Portraits",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "minimal lighting",
+        "editorial"
+      ],
+      "summary": "A silhouette-led portrait prompt for strong color gradients, glossy reflections, and clean composition.",
+      "prompt": "Generate a cinematic minimal portrait of a solitary man standing in an intense orange-to-red gradient environment with strong silhouette lighting, deep shadow contrast, a reflective glossy floor, and a symmetrical composition. Keep the scene stripped down and controlled, with one dominant subject, clean edges, minimal visual noise, and a fashion-editorial sense of drama. The result should feel premium, graphic, and modern rather than busy or over-rendered.",
+      "whyItWorks": [
+        "It keeps the visual brief simple, which helps the model lock into composition and lighting quickly.",
+        "The gradient environment and glossy floor give the portrait a memorable studio-world feel.",
+        "Minimal constraints are ideal for high-contrast editorial images where shape matters more than detail overload."
+      ],
+      "variables": [
+        "subject gender",
+        "gradient colors",
+        "camera distance",
+        "pose direction"
+      ],
+      "tips": [
+        "If the portrait feels flat, ask for a stronger rim light or a clearer floor reflection.",
+        "Use one extra keyword like `fashion campaign` or `music cover` to steer the final mood."
+      ],
+      "mediaAlt": "GPT Image 2 cinematic minimal portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case2/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/cinematic-minimal-portrait",
+      "image": "/prompt-library/images/013-cinematic-minimal-portrait.jpg",
+      "imageBytes": 84879
+    },
+    {
+      "id": "persona-style-character-reference-card",
+      "title": "Persona-Style Character Reference Card",
+      "sourceTitle": "Persona-Style Character Reference Card",
+      "category": "Character Design",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "character sheet",
+        "reference card",
+        "concept art"
+      ],
+      "summary": "A structured character-sheet prompt for front, side, and back views with palette and expression callouts.",
+      "prompt": "Based on the character and background reference, create a polished official-style character reference card. Include front, side, and back views, a few expression variations, callouts for clothing and equipment details, a compact color palette, and a short worldbuilding note. Use an organized white-background layout with illustration-style panels, high-resolution concept-art quality, and a presentation that feels like a professional game or animation design document.",
+      "whyItWorks": [
+        "The prompt asks for a clear layout structure, which is essential for character-sheet outputs.",
+        "Multiple required panels help the model produce a more useful reference document instead of a single hero image.",
+        "The white-background concept-sheet format makes the result practical for portfolios, pitches, and design docs."
+      ],
+      "variables": [
+        "character archetype",
+        "worldbuilding note",
+        "equipment details",
+        "panel density"
+      ],
+      "tips": [
+        "If the sheet becomes cluttered, reduce the number of expression panels and keep one stronger hero figure.",
+        "Mention a target genre like JRPG, sci-fi, or fantasy to make the design language more consistent."
+      ],
+      "mediaAlt": "GPT Image 2 persona-style character reference card sample",
+      "mediaUrl": "https://cdn.evolink.ai/character_case2/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/persona-style-character-reference-card",
+      "image": "/prompt-library/images/014-persona-style-character-reference-card.jpg",
+      "imageBytes": 247859
+    },
+    {
+      "id": "korean-idol-3x3-grid-portrait",
+      "title": "韩系偶像私房卧室写真",
+      "sourceTitle": "韩系偶像私房卧室写真",
+      "category": "Portraits",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "korean idol",
+        "candid photography"
+      ],
+      "summary": "韩系偶像风格私房人像：回眸姿态、温暖卧室氛围灯光、复古胶片颗粒质感。",
+      "prompt": "9:16 vertical candid portrait of a young Korean woman glancing back over her shoulder in a dimly lit bedroom. She wears a loose off-shoulder cream knit sweater with a thin strap camisole underneath. Hair pulled up in a messy bun with loose strands framing her face. Warm amber ambient lighting from a single bedside lamp, slightly cluttered room background with a wall clock, vanity shelf, and scattered items creating a lived-in feel. Soft focus on the background, sharp focus on the face and shoulder. Natural skin texture with subtle warm glow, slightly parted lips, gentle eye contact with the camera. Vintage film grain, muted warm tones, lowered contrast, slight vignette. Intimate candid photography mood, Korean idol photobook aesthetic, no watermark, no text.",
+      "whyItWorks": [
+        "The over-the-shoulder glance creates a natural candid feel that avoids stiff posed portraits.",
+        "The warm ambient lighting and messy room background add authenticity and intimacy.",
+        "Vintage film grain and muted tones give it the distinctive Korean idol photobook look."
+      ],
+      "variables": [
+        "outfit style",
+        "lighting mood",
+        "room setting",
+        "pose direction"
+      ],
+      "tips": [
+        "Add a specific camera model like \"Fujifilm X100V\" to push the film-like quality further.",
+        "If the background is too distracting, simplify to \"minimal bedroom, single light source\"."
+      ],
+      "mediaAlt": "GPT Image 2 Korean idol candid bedroom portrait with warm ambient lighting",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case11/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/korean-idol-3x3-grid-portrait",
+      "image": "/prompt-library/images/015-korean-idol-3x3-grid-portrait.jpg",
+      "imageBytes": 102513
+    },
+    {
+      "id": "fujifilm-strawberry-school-portrait",
+      "title": "Fujifilm Strawberry School Portrait",
+      "sourceTitle": "Fujifilm Strawberry School Portrait",
+      "category": "Portraits",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "film simulation",
+        "japanese"
+      ],
+      "summary": "A Fujifilm analog-style school portrait with pastel tones, film grain, and a playful strawberry prop.",
+      "prompt": "9:16 vertical 鈥?Japanese Fuji film style portrait, single subject. Fujifilm analog aesthetic (Pro 400H / Superia feel), soft pastel tones, slight green-magenta shift, low contrast, gentle highlight roll-off, fine film grain, subtle halation, slight vignette. Bright natural daylight, diffused sunlight through window, soft shadows, airy atmosphere. Young female idol, natural minimal makeup, fresh glowing skin, realistic texture. Outfit: Japanese school uniform (sailor-style or blazer), neatly styled, youthful and clean. Hair: natural dark hair, straight or softly flowing, a few loose strands. Pose: front-facing, relaxed posture, one hand gently holding a strawberry near lips, mid-action as if about to take a bite. Expression: soft playful gaze, light smile, gentle eye contact with camera. Setting: minimal indoor near window, clean background, everyday atmosphere. Mood: fresh, youthful, sweet everyday moment, understated charm.",
+      "whyItWorks": [
+        "The specific Fujifilm stock names give the model a concrete color science target.",
+        "The strawberry prop adds a focal point and narrative without overcomplicating the scene.",
+        "Halation and vignette cues push the result toward authentic analog aesthetics."
+      ],
+      "variables": [
+        "film stock",
+        "prop item",
+        "school uniform style",
+        "season mood"
+      ],
+      "tips": [
+        "Swap \"Pro 400H\" for \"Kodak Portra 400\" to get warmer skin tones and less green shift.",
+        "If the uniform looks generic, specify \"navy blazer with white blouse and plaid skirt\"."
+      ],
+      "mediaAlt": "GPT Image 2 Fujifilm strawberry school portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case15/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/fujifilm-strawberry-school-portrait",
+      "image": "/prompt-library/images/016-fujifilm-strawberry-school-portrait.jpg",
+      "imageBytes": 137828
+    },
+    {
+      "id": "vintage-newspaper-front-page",
+      "title": "Vintage Newspaper Front Page Design",
+      "sourceTitle": "Vintage Newspaper Front Page Design",
+      "category": "Posters",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "newspaper",
+        "vintage",
+        "editorial design"
+      ],
+      "summary": "A realistic vintage newspaper front page with bold headlines, columns, and editorial photography layout.",
+      "prompt": "Create the most realistic front page design of a vintage newspaper. The layout should be made in the style of a real printed newspaper with a cinematic black-and-white aesthetic. The main photo should be prominently placed in the center, framed like an editorial article header. Create a bold, attention-grabbing headline at the top with a smaller subtitle underneath. Add realistic newspaper elements: columns of small text, a fictitious publication name at the top, date, issue number and location, decorative lines, dividers, and vintage typography, small additional articles or captions. Style: black and white or slightly faded monochrome paper, fine paper texture, grain, and ink defects, small shadows and creases that mimic real printed paper. The aesthetics of a clean but slightly worn vintage newspaper. Aspect ratio: 4:5, high-detail, ultra-realistic hybrid of editorial photography and print design.",
+      "whyItWorks": [
+        "The prompt defines both the visual style and the structural layout of a real newspaper.",
+        "Texture cues like grain, ink defects, and creases push the output past flat digital rendering.",
+        "The editorial framing makes the result feel like a found artifact rather than a generated image."
+      ],
+      "variables": [
+        "publication name",
+        "headline topic",
+        "era decade",
+        "photo subject"
+      ],
+      "tips": [
+        "Add a specific date and event to make the newspaper feel historically grounded.",
+        "For color newspapers, switch to \"1970s tabloid style with bold red and blue masthead\"."
+      ],
+      "mediaAlt": "GPT Image 2 vintage newspaper front page sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case70/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/vintage-newspaper-front-page",
+      "image": "/prompt-library/images/017-vintage-newspaper-front-page.jpg",
+      "imageBytes": 260129
+    },
+    {
+      "id": "strawberry-soft-serve-product-photo",
+      "title": "Strawberry Soft Serve Product Photography",
+      "sourceTitle": "Strawberry Soft Serve Product Photography",
+      "category": "Product Photography",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "product photography",
+        "food",
+        "commercial"
+      ],
+      "summary": "A premium food product photography prompt for a strawberry soft-serve ice cream with clean commercial styling.",
+      "prompt": "Ultra-realistic product photography of a rich strawberry soft-serve ice cream in a crispy waffle cone, styled with a clean, modern premium aesthetic. The soft serve is vibrant natural pink, thick and creamy, sculpted into a smooth swirl with a softly curled peak. The cone has a rustic, crunchy texture with slightly uneven edges for an artisanal feel. The background is soft beige with natural sunlight casting subtle leaf shadows, creating a calm, organic atmosphere. Include softly blurred greenery in the foreground for depth. The composition is minimal, balanced, and uses negative space effectively, similar to high-end American food brand ads. Include modern English typography in a clean, elegant layout. Lighting: soft natural daylight, warm highlights, shallow depth of field, high-end commercial food photography style. Mood: fresh, premium, modern, and inviting.",
+      "whyItWorks": [
+        "It combines food styling language with commercial photography direction for a premium result.",
+        "Leaf shadows and foreground greenery add depth without competing with the product.",
+        "The typography instruction makes the output usable as a campaign-ready asset."
+      ],
+      "variables": [
+        "ice cream flavor",
+        "background color",
+        "typography style",
+        "price badge"
+      ],
+      "tips": [
+        "If the text renders poorly, generate the image without text and add typography in a design tool.",
+        "For a Japanese konbini aesthetic, switch to \"white background, minimal, convenience store packaging style\"."
+      ],
+      "mediaAlt": "GPT Image 2 strawberry soft serve product photography sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case79/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/strawberry-soft-serve-product-photo",
+      "image": "/prompt-library/images/018-strawberry-soft-serve-product-photo.jpg",
+      "imageBytes": 136491
+    },
+    {
+      "id": "chengdu-food-map-illustration",
+      "title": "Chengdu Food Map Illustration",
+      "sourceTitle": "Chengdu Food Map Illustration",
+      "category": "Posters",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "food map",
+        "illustration",
+        "chinese city"
+      ],
+      "summary": "A hand-drawn city food map illustration with bird-eye view, cute food icons, and watercolor-pencil texture.",
+      "prompt": "$19",
+      "whyItWorks": [
+        "The bird-eye perspective and cute proportions create an immediately engaging visual format.",
+        "Specific food landmarks with recommendation quotes make the map feel authentic and useful.",
+        "The watercolor-pencil texture instruction prevents the output from looking digitally flat."
+      ],
+      "variables": [
+        "city name",
+        "number of food spots",
+        "illustration style",
+        "border decoration"
+      ],
+      "tips": [
+        "Replace the city name and landmarks to generate food maps for any city.",
+        "For a more modern look, try \"flat vector illustration with bold colors\" instead of watercolor."
+      ],
+      "mediaAlt": "GPT Image 2 Chengdu food map illustration sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case3/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/chengdu-food-map-illustration",
+      "image": "/prompt-library/images/019-chengdu-food-map-illustration.jpg",
+      "imageBytes": 382206
+    },
+    {
+      "id": "guangzhou-paper-cut-city-poster",
+      "title": "Guangzhou Paper-Cut City Poster",
+      "sourceTitle": "Guangzhou Paper-Cut City Poster",
+      "category": "Posters",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "paper-cut art",
+        "city poster",
+        "chinese aesthetic"
+      ],
+      "summary": "A paper-cut art city poster with intricate cutout skyline silhouettes and metallic foil textures.",
+      "prompt": "Paper-cut art inspired by the modern urban landscape of Zhujiang New Town, using intricate cutout techniques on a single sheet to create a three-dimensional depiction of landmark buildings such as Canton Tower and the East-West Twin Towers, along with the bustling cityscape. All buildings and elements are connected by flowing lines and structures with no isolated parts, forming a complete urban tableau. The piece uses metallic foil or glossy paper material with delicate light-and-shadow luster on the surface, presenting soft highlights and shadows under illumination as if gently lit by city lights. The background features a blurred skyline backdrop, accented with faintly visible plazas and tree silhouettes. The work artfully incorporates weightless dandelion wisps or starlight-like dynamic light particles, symbolizing dreams and vitality. The overall visual is rendered in 8K ultra-high definition with rich detail, realistic yet deeply artistically expressive.",
+      "whyItWorks": [
+        "Paper-cut art is a distinctive visual style that stands out from typical poster designs.",
+        "Connected line structures prevent the model from creating floating, disconnected elements.",
+        "Metallic foil and light-play descriptions add realistic material quality."
+      ],
+      "variables": [
+        "city landmarks",
+        "paper material",
+        "color scheme",
+        "floating elements"
+      ],
+      "tips": [
+        "Replace the city landmarks to create paper-cut posters for any city.",
+        "For a traditional red paper-cut look, switch to \"classic red paper with white cutout silhouettes\"."
+      ],
+      "mediaAlt": "GPT Image 2 Guangzhou paper-cut city poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case27/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/guangzhou-paper-cut-city-poster",
+      "image": "/prompt-library/images/020-guangzhou-paper-cut-city-poster.jpg",
+      "imageBytes": 182924
+    },
+    {
+      "id": "extreme-perspective-typography-bridge",
+      "title": "Extreme Perspective Typography Bridge",
+      "sourceTitle": "Extreme Perspective Typography Bridge",
+      "category": "Posters",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "typography",
+        "perspective",
+        "cinematic"
+      ],
+      "summary": "A dramatic vanishing-point typography prompt with giant text painted onto a bridge surface.",
+      "prompt": "A cross-sea bridge photographed from a dramatic cinematic side angle. Giant bold sans-serif text painted directly onto the bridge surface, starting large near the camera and progressively foreshortening toward the vanishing point. The letterforms conform to the surface curvature, appearing surface-integrated rather than floating. Oversized bright yellow text with sharp orange outline, extreme perspective distortion aligned to the vanishing point. Cinematic lighting, subtle motion blur, poster-grade dynamic integrated typography, modern advertising aesthetics. The text reads the bridge name in large characters.",
+      "whyItWorks": [
+        "Surface-integrated typography is one of the hardest and most impressive image generation tasks.",
+        "The vanishing-point perspective creates dramatic visual impact from a single composition.",
+        "Bright yellow on architecture creates high contrast and advertising-grade visual punch."
+      ],
+      "variables": [
+        "structure type",
+        "text content",
+        "text color",
+        "camera angle"
+      ],
+      "tips": [
+        "If text floats above the surface, reinforce \"painted onto the physical surface, not overlaid\".",
+        "Try this technique on highways, stadium walls, or building facades for different effects."
+      ],
+      "mediaAlt": "GPT Image 2 extreme perspective typography bridge sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case28/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/extreme-perspective-typography-bridge",
+      "image": "/prompt-library/images/021-extreme-perspective-typography-bridge.jpg",
+      "imageBytes": 289786
+    },
+    {
+      "id": "dreamy-watercolor-editorial-illustration",
+      "title": "Dreamy Watercolor Editorial Illustration",
+      "sourceTitle": "Dreamy Watercolor Editorial Illustration",
+      "category": "Posters",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "watercolor",
+        "illustration",
+        "editorial"
+      ],
+      "summary": "A soft watercolor illustration prompt with impressionist brushstrokes and cold-pressed paper texture.",
+      "prompt": "Dreamy watercolor illustration with impressionist aesthetic, loose brushstrokes and translucent washes in soft pastel tones. Soft blending over cold-pressed paper texture, delicate lighting, clean composition, minimalist focus, a sense of calm, lightness, and ephemeral beauty. High quality, editorial style. The subject should feel poetic and understated.",
+      "whyItWorks": [
+        "The medium-specific language (cold-pressed paper, translucent washes) guides the model toward authentic watercolor rendering.",
+        "Minimalist focus prevents the model from overloading the composition.",
+        "The emotional direction (calm, ephemeral beauty) shapes mood without restricting subject matter."
+      ],
+      "variables": [
+        "subject matter",
+        "color palette",
+        "paper texture",
+        "brushstroke density"
+      ],
+      "tips": [
+        "Add a specific subject like \"a single peony in a glass vase\" for a more directed result.",
+        "For bolder watercolor, add \"high pigment concentration, visible paint pooling, wet-on-wet technique\"."
+      ],
+      "mediaAlt": "GPT Image 2 dreamy watercolor editorial illustration sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case31/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/dreamy-watercolor-editorial-illustration",
+      "image": "/prompt-library/images/022-dreamy-watercolor-editorial-illustration.jpg",
+      "imageBytes": 75160
+    },
+    {
+      "id": "character-relationship-map-poster",
+      "title": "Character Relationship Map Poster",
+      "sourceTitle": "Character Relationship Map Poster",
+      "category": "Posters",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "relationship map",
+        "infographic",
+        "character design"
+      ],
+      "summary": "A high-design character relationship map poster with portraits, connection lines, and structured layout.",
+      "prompt": "Generate a high-design character relationship map poster based on the given theme. Include portraits of the main characters, name labels, relationship connection lines between characters, and relationship descriptions. The overall layout should be clear and layered, with a harmonious color palette and refined typography 鈥?information-dense yet never feeling crowded. The style combines modern infographic design with cinematic movie poster aesthetics.",
+      "whyItWorks": [
+        "Character relationship maps are high-engagement content formats for fandoms and media.",
+        "The prompt balances information density with visual clarity, which is key for this format.",
+        "Combining infographic and movie poster styles produces a premium, shareable result."
+      ],
+      "variables": [
+        "theme or IP",
+        "number of characters",
+        "visual style",
+        "color scheme"
+      ],
+      "tips": [
+        "Specify the exact number of characters (e.g., \"6 main characters\") to control complexity.",
+        "For anime style, add \"anime illustration style with chibi character portraits\"."
+      ],
+      "mediaAlt": "GPT Image 2 character relationship map poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case34/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/character-relationship-map-poster",
+      "image": "/prompt-library/images/023-character-relationship-map-poster.jpg",
+      "imageBytes": 424673
+    },
+    {
+      "id": "gal-game-character-intro-page",
+      "title": "Gal Game Character Introduction Page",
+      "sourceTitle": "Gal Game Character Introduction Page",
+      "category": "Character Design",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "gal game",
+        "character page",
+        "anime"
+      ],
+      "summary": "A visual novel character introduction page with standing art, chibi sprite, expression variants, and profile card.",
+      "prompt": "Create a high-quality character introduction page in the style of a Japanese visual novel (gal game). Include the full standing illustration, a chibi character variant, facial expression variations, and a CG illustration preview. Add a character profile section with name, image color, height, weight, and a signature quote. The layout should look like a real game website character page 鈥?polished enough to use as-is. Clean white background, organized grid layout, anime illustration style.",
+      "whyItWorks": [
+        "The gal game format is a well-defined visual template that the model can follow.",
+        "Multiple character views (standing, chibi, expressions) demonstrate consistency in one image.",
+        "The profile card structure makes the result feel like a complete, production-ready asset."
+      ],
+      "variables": [
+        "character archetype",
+        "art style",
+        "color theme",
+        "personality traits"
+      ],
+      "tips": [
+        "Provide a specific character description for more targeted results.",
+        "For a darker RPG style, switch to \"JRPG character status screen with stats and equipment\"."
+      ],
+      "mediaAlt": "GPT Image 2 gal game character introduction page sample",
+      "mediaUrl": "https://cdn.evolink.ai/character_case3/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/gal-game-character-intro-page",
+      "image": "/prompt-library/images/024-gal-game-character-intro-page.jpg",
+      "imageBytes": 219406
+    },
+    {
+      "id": "saint-seiya-gold-saints-card-grid",
+      "title": "Saint Seiya Gold Saints Card Grid",
+      "sourceTitle": "Saint Seiya Gold Saints Card Grid",
+      "category": "Character Design",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "card grid",
+        "anime",
+        "character cards"
+      ],
+      "summary": "A 12-cell card grid layout featuring character portraits with labeled names in a collectible card format.",
+      "prompt": "Generate a 12-cell card grid image of the 12 Gold Saints from Saint Seiya, with each card displaying the corresponding character name. Arrange 4 cards per row, 16:9 aspect ratio. Each card has its own individual border, and the character wears an ornate Gold Cloth armor. The background of each card features the starry constellation pattern matching that Saint's zodiac sign. The overall style is that of a high-quality collectible game card set.",
+      "whyItWorks": [
+        "The strict grid layout gives the model a clear structural constraint to follow.",
+        "Named character cards create a collectible format with high shareability.",
+        "Per-card backgrounds (zodiac constellations) add visual variety within a unified design."
+      ],
+      "variables": [
+        "IP or character set",
+        "grid dimensions",
+        "card border style",
+        "background theme"
+      ],
+      "tips": [
+        "Replace with any character roster 鈥?Pok茅mon, Marvel heroes, historical figures, etc.",
+        "If names render incorrectly, generate the grid without text and add labels in post-production."
+      ],
+      "mediaAlt": "GPT Image 2 Saint Seiya gold saints card grid sample",
+      "mediaUrl": "https://cdn.evolink.ai/character_case8/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/saint-seiya-gold-saints-card-grid",
+      "image": "/prompt-library/images/025-saint-seiya-gold-saints-card-grid.jpg",
+      "imageBytes": 375434
+    },
+    {
+      "id": "new-chinese-minimalist-floral",
+      "title": "New Chinese Minimalist Floral Illustration",
+      "sourceTitle": "New Chinese Minimalist Floral Illustration",
+      "category": "Posters",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "chinese aesthetic",
+        "illustration",
+        "minimalist"
+      ],
+      "summary": "A high-end CG illustration combining a giant lotus container with a miniature glowing city inside, set on calm water.",
+      "prompt": "$1a",
+      "whyItWorks": [
+        "The lotus-as-container concept creates a unique world-within-a-flower visual metaphor.",
+        "The cold-warm contrast between city lights and flower tones adds visual sophistication.",
+        "The tiny red figure at the bottom provides scale contrast and a single focal color accent."
+      ],
+      "variables": [
+        "flower type",
+        "miniature city",
+        "figure clothing color",
+        "background texture"
+      ],
+      "tips": [
+        "Replace the city with any scene 鈥?a mountain village, a starfield, or an underwater world.",
+        "For a darker, moodier version, switch the background to deep indigo with gold accents."
+      ],
+      "mediaAlt": "GPT Image 2 new Chinese minimalist floral illustration sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case93/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/new-chinese-minimalist-floral",
+      "image": "/prompt-library/images/026-new-chinese-minimalist-floral.jpg",
+      "imageBytes": 127228
+    },
+    {
+      "id": "vertical-wuxia-heroine-portrait",
+      "title": "Vertical Wuxia Heroine Portrait",
+      "sourceTitle": "Vertical Wuxia Heroine Portrait",
+      "category": "Portraits",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "wuxia",
+        "cinematic",
+        "chinese fantasy"
+      ],
+      "summary": "A dramatic wuxia swordswoman portrait with rain, moonlight, bamboo forest, and cinematic wet-fabric dynamics.",
+      "prompt": "9:16 vertical, ultimate wuxia style, a stunning young Eastern swordswoman, cold and sharp phoenix eyes, porcelain skin, long straight black hair wet and windswept. Wearing a soaked dark black martial arts outfit with a wide-sleeved dark robe, blown dramatically by the wind. A soft sword belt at the waist, long boots, right hand holding an ancient sword emitting a faint blue sword qi glow. Dynamic pose: body slightly turned, looking back over shoulder, robes billowing. Background: moonlit rain-mist-covered bamboo forest path, giant full moon, stone path, ancient lanterns, thin mist and rain. Dramatic cold moonlight combined with blue sword qi, wet-surface water reflections, ultra-dynamic feel with detailed fabric folds, hair strand movement, and realistic water droplet reflections. Cinematic lighting, 8K, masterpiece, ultra realistic, dramatic atmosphere.",
+      "whyItWorks": [
+        "Wet fabric and wind dynamics create dramatic visual energy that defines wuxia aesthetics.",
+        "The blue sword qi provides a strong color accent against the dark, monochromatic scene.",
+        "Moon, bamboo, mist, and rain combine classic wuxia environmental elements."
+      ],
+      "variables": [
+        "weapon type",
+        "outfit color",
+        "weather effects",
+        "background setting"
+      ],
+      "tips": [
+        "For a male character, swap the description to \"rugged swordsman with stubble and battle scars\".",
+        "If the sword qi looks too fantasy, reduce to \"polished steel blade reflecting moonlight\"."
+      ],
+      "mediaAlt": "GPT Image 2 vertical wuxia heroine portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case98/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/vertical-wuxia-heroine-portrait",
+      "image": "/prompt-library/images/027-vertical-wuxia-heroine-portrait.jpg",
+      "imageBytes": 155636
+    },
+    {
+      "id": "naturalist-food-specimen-cross-section",
+      "title": "Naturalist Food Specimen Cross-Section",
+      "sourceTitle": "Naturalist Food Specimen Cross-Section",
+      "category": "Posters",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "naturalist",
+        "food photography",
+        "scientific illustration"
+      ],
+      "summary": "A museum-grade food cross-section with Caravaggio lighting, structural annotations, and specimen-photography aesthetics.",
+      "prompt": "A food specimen dissected and displayed like a museum naturalist discovery. One half preserves the outer surface with its natural texture and color; the other half is cut to the core, revealing the internal structure in sharp detail. The background is pure black velvet. The food floats in the frame like something precious and dangerous. Annotated labels hug the structural edges in handwritten serif typography, never floating. Each annotation has three lines: structure name, composition data, and a plain-language explanation. Main title in warm ivory uppercase at the top-left. Overall aesthetic: Audubon naturalist illustration meets Caravaggio lighting meets the most beautiful scientific photography ever made. 4K precision, specimen lighting, extreme internal detail. Realistic style, not diagram, not cartoon. Every material has true physical texture: rough, smooth, wet, dry, dense, porous.",
+      "whyItWorks": [
+        "The Caravaggio lighting reference creates dramatic chiaroscuro that elevates food photography.",
+        "Structural annotations add educational value and visual complexity.",
+        "The specimen-photography framing makes ordinary food feel monumental and collectible."
+      ],
+      "variables": [
+        "food item",
+        "annotation language",
+        "lighting style",
+        "number of labels"
+      ],
+      "tips": [
+        "Try this with visually rich cross-sections like pomegranate, dragon fruit, or artichoke.",
+        "For a lighter version, switch to \"white marble slab background with botanical illustration style\"."
+      ],
+      "mediaAlt": "GPT Image 2 naturalist food specimen cross-section sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case112/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/naturalist-food-specimen-cross-section",
+      "image": "/prompt-library/images/028-naturalist-food-specimen-cross-section.jpg",
+      "imageBytes": 240829
+    },
+    {
+      "id": "eastern-fantasy-female-portrait",
+      "title": "Eastern Fantasy Female Half-Portrait",
+      "sourceTitle": "Eastern Fantasy Female Half-Portrait",
+      "category": "Portraits",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "fantasy",
+        "eastern aesthetic",
+        "CG illustration"
+      ],
+      "summary": "A high-end CG half-portrait with ethereal eastern beauty, golden backlight, and flowing silk with gilt textures.",
+      "prompt": "$1b",
+      "whyItWorks": [
+        "The backlight and rim-light specifications create an ethereal glow that defines fantasy aesthetics.",
+        "Flowers embedded in flowing hair add organic detail without cluttering the composition.",
+        "Clean background with particle effects maintains focus on the subject."
+      ],
+      "variables": [
+        "hair color and flowers",
+        "silk color",
+        "lighting temperature",
+        "background mood"
+      ],
+      "tips": [
+        "For a darker fantasy version, switch to \"dark navy background with cold blue rim light and ember particles\".",
+        "Reduce the particle effects if the result feels too busy."
+      ],
+      "mediaAlt": "GPT Image 2 eastern fantasy female half-portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case109/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/eastern-fantasy-female-portrait",
+      "image": "/prompt-library/images/029-eastern-fantasy-female-portrait.jpg",
+      "imageBytes": 209254
+    },
+    {
+      "id": "social-app-match-success-screen",
+      "title": "Social App Match Success Screen",
+      "sourceTitle": "Social App Match Success Screen",
+      "category": "UI Mockups",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "social app",
+        "UI mockup",
+        "match screen"
+      ],
+      "summary": "A dating app match-success screen with profile cards, heart effects, and gradient UI design.",
+      "prompt": "A social dating app match success screen mockup. Two user profile cards colliding in the center with a glowing heart effect between them. The headline reads \"It's a Match!\" with a subtitle below. Each card shows a profile photo, name, age, location, and job title. Below the cards, two action buttons: a primary pink \"Chat\" button and a secondary \"Continue\" button. Dark purple gradient background with floating pink heart particles and sparkle effects. Clean, modern mobile UI design, 9:16 vertical aspect ratio, realistic app screenshot aesthetic, polished shadows, and glass-morphism card edges.",
+      "whyItWorks": [
+        "The match-success screen is a universally recognized UI pattern, which helps the model produce accurate layouts.",
+        "Specific UI elements (buttons, labels, profile cards) give the model clear structural targets.",
+        "The purple-pink gradient and heart particles create a visually engaging result suitable for portfolios."
+      ],
+      "variables": [
+        "app theme color",
+        "card layout style",
+        "particle effects",
+        "button text"
+      ],
+      "tips": [
+        "If the text renders poorly, use the result as a visual mockup and overlay clean text in Figma.",
+        "For a Western dating app style, switch to \"Tinder-like swipe match screen with orange accent\"."
+      ],
+      "mediaAlt": "GPT Image 2 social app match success screen sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case86/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/social-app-match-success-screen",
+      "image": "/prompt-library/images/030-social-app-match-success-screen.jpg",
+      "imageBytes": 106846
+    },
+    {
+      "id": "35mm-flash-editorial-portrait",
+      "title": "35mm Flash Editorial Portrait",
+      "sourceTitle": "35mm Flash Editorial Portrait",
+      "category": "Portraits",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "35mm film",
+        "flash photography"
+      ],
+      "summary": "A bold editorial portrait lit by harsh on-camera flash with authentic 35mm film grain and sporty styling.",
+      "prompt": "$1c",
+      "whyItWorks": [
+        "Direct on-camera flash creates a distinct retro editorial look that separates it from soft studio lighting.",
+        "The low-angle POV adds dynamism and an intimate connection with the viewer.",
+        "Mixing dusk ambient light with harsh flash produces a rich, layered color palette."
+      ],
+      "variables": [
+        "subject styling",
+        "sport or activity",
+        "flash intensity",
+        "background setting"
+      ],
+      "tips": [
+        "For a softer look, replace \"harsh direct on-camera flash\" with \"bounced fill flash\".",
+        "Adding \"motion blur on hair strands\" can increase the dynamic energy."
+      ],
+      "mediaAlt": "GPT Image 2 35mm flash editorial portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case4/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/35mm-flash-editorial-portrait",
+      "image": "/prompt-library/images/031-35mm-flash-editorial-portrait.jpg",
+      "imageBytes": 120592
+    },
+    {
+      "id": "soft-airy-35mm-portrait",
+      "title": "Soft Airy 35mm Portrait",
+      "sourceTitle": "Soft Airy 35mm Portrait",
+      "category": "Portraits",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "35mm film",
+        "japanese aesthetic"
+      ],
+      "summary": "A dreamy, overexposed 35mm portrait with soft pastel tones and Japanese minimalist styling.",
+      "prompt": "Analog 35mm film photography, soft airy Japanese-style aesthetic, gentle diffused natural window light, slight overexposure, pastel tones, low contrast, soft highlights, minimal indoor setting near a window with white curtains, clean light-colored wall, natural composition, eye-level, slightly closer full-body framing (mid-thigh to head), young East Asian woman, natural minimal makeup, soft realistic skin texture, long slightly messy dark hair, oversized white button-up shirt, light casual shorts, barefoot, simple and relaxed styling, standing naturally with relaxed posture, arms loosely at sides, facing camera, gentle soft smile, subtle stillness, focus on light, air, and quiet everyday mood, soft film grain, dreamy and understated atmosphere.",
+      "whyItWorks": [
+        "Slight overexposure and pastel tones replicate the coveted Japanese film aesthetic.",
+        "Minimal indoor setting keeps composition clean and focused on the subject.",
+        "Describing \"stillness\" and \"everyday mood\" guides the model toward a candid, unposed feel."
+      ],
+      "variables": [
+        "subject description",
+        "clothing style",
+        "window light direction",
+        "color temperature"
+      ],
+      "tips": [
+        "For warmer tones, specify \"golden hour window light\" instead of diffused daylight.",
+        "Adding \"Fujifilm Pro 400H color palette\" can push the aesthetic further."
+      ],
+      "mediaAlt": "GPT Image 2 soft airy 35mm portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case6/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/soft-airy-35mm-portrait",
+      "image": "/prompt-library/images/032-soft-airy-35mm-portrait.jpg",
+      "imageBytes": 201533
+    },
+    {
+      "id": "luxury-glam-beauty-portrait",
+      "title": "Luxury Glam Beauty Portrait",
+      "sourceTitle": "Luxury Glam Beauty Portrait",
+      "category": "Portraits",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "beauty",
+        "high fashion"
+      ],
+      "summary": "A high-fashion beauty portrait with luxury textures, lens flare, and monochromatic elegance.",
+      "prompt": "Luxury Glam Beauty Portrait: Beautiful Black woman, youthful spirit, creamy vanilla, silk press, mahogany red, subtle confidence, textured fabric, sapphire blue, minimal jewelry, beachside breeze, lens flare effect, nostalgic, cinematic lens, symmetrical composition, soft focus, high fashion photography, monochromatic, dewy finish, mysterious tension, layered elements.",
+      "whyItWorks": [
+        "Keyword-driven prompts with strong visual anchors let the model compose a cohesive luxury aesthetic.",
+        "Symmetrical composition and soft focus are hallmarks of high-fashion beauty photography.",
+        "The mix of texture cues (silk, fabric, dewy) gives the model rich material references."
+      ],
+      "variables": [
+        "subject description",
+        "color palette",
+        "jewelry style",
+        "backdrop setting"
+      ],
+      "tips": [
+        "Add \"studio ring light\" for a more polished beauty look.",
+        "Swap monochromatic for \"split complementary palette\" to add color contrast."
+      ],
+      "mediaAlt": "GPT Image 2 luxury glam beauty portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case7/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/luxury-glam-beauty-portrait",
+      "image": "/prompt-library/images/033-luxury-glam-beauty-portrait.jpg",
+      "imageBytes": 182064
+    },
+    {
+      "id": "cosplayer-galgame-screenshot",
+      "title": "Cosplayer Galgame Screenshot",
+      "sourceTitle": "Cosplayer Galgame Screenshot",
+      "category": "Portraits",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "cosplay",
+        "galgame",
+        "UI mockup"
+      ],
+      "summary": "A vertical phone screenshot blending a realistic cosplayer with galgame-style dialogue UI overlay.",
+      "prompt": "$1d",
+      "whyItWorks": [
+        "Layering realistic photography with game UI creates a novel hybrid format.",
+        "Phone status bar and dialogue box details sell the screenshot illusion.",
+        "The warm, healing tone creates emotional engagement beyond a simple portrait."
+      ],
+      "variables": [
+        "character name",
+        "dialogue text",
+        "indoor setting",
+        "costume style"
+      ],
+      "tips": [
+        "Keep the dialogue text short (1-2 lines) for better text rendering.",
+        "Specify the exact time shown on the status bar for extra realism."
+      ],
+      "mediaAlt": "GPT Image 2 cosplayer galgame screenshot sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case8/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/cosplayer-galgame-screenshot",
+      "image": "/prompt-library/images/034-cosplayer-galgame-screenshot.jpg",
+      "imageBytes": 153722
+    },
+    {
+      "id": "urban-turn-back-street-portrait",
+      "title": "Urban Turn-Back Street Portrait",
+      "sourceTitle": "Urban Turn-Back Street Portrait",
+      "category": "Portraits",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "street photography",
+        "urban"
+      ],
+      "summary": "A candid street portrait capturing a young woman glancing back at the camera in golden backlight on a city crosswalk.",
+      "prompt": "$1e",
+      "whyItWorks": [
+        "The over-the-shoulder pose creates dynamic tension and visual interest.",
+        "Golden backlight with lens flare instantly elevates the image to cinematic quality.",
+        "Detailed clothing and accessory descriptions ensure consistent, grounded character design."
+      ],
+      "variables": [
+        "subject appearance",
+        "outfit style",
+        "urban setting",
+        "time of day"
+      ],
+      "tips": [
+        "For a moodier version, replace golden light with \"overcast diffused light\" and \"desaturated tones\".",
+        "The leading lines from zebra crossings are a strong composition tool 鈥?keep them."
+      ],
+      "mediaAlt": "GPT Image 2 urban turn-back street portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case9/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/urban-turn-back-street-portrait",
+      "image": "/prompt-library/images/035-urban-turn-back-street-portrait.jpg",
+      "imageBytes": 190082
+    },
+    {
+      "id": "sam-altman-skatepark-snapshot",
+      "title": "Sam Altman Skatepark Snapshot",
+      "sourceTitle": "Sam Altman Skatepark Snapshot",
+      "category": "Portraits",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "celebrity",
+        "candid"
+      ],
+      "summary": "A playful prompt placing a public figure on a skateboard at an empty skatepark.",
+      "prompt": "Sam Altman on a skateboard at a skatepark with no people.",
+      "whyItWorks": [
+        "Extremely minimal prompts can produce surprisingly coherent results when the subject is well-known.",
+        "Specifying \"no people\" keeps the composition clean and focused.",
+        "The unexpected context (tech CEO + skatepark) creates visual humor."
+      ],
+      "variables": [
+        "public figure",
+        "activity",
+        "location",
+        "crowd level"
+      ],
+      "tips": [
+        "Add \"candid photography style, shallow depth of field\" for a more editorial feel.",
+        "Short prompts work best with well-known subjects; lesser-known references need more detail."
+      ],
+      "mediaAlt": "GPT Image 2 Sam Altman skatepark snapshot sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case10/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/sam-altman-skatepark-snapshot",
+      "image": "/prompt-library/images/036-sam-altman-skatepark-snapshot.jpg",
+      "imageBytes": 92263
+    },
+    {
+      "id": "soft-black-mist-editorial-portrait",
+      "title": "Soft Black Mist Editorial Portrait",
+      "sourceTitle": "Soft Black Mist Editorial Portrait",
+      "category": "Portraits",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "editorial",
+        "black mist filter"
+      ],
+      "summary": "An understated editorial portrait with soft black mist filter haze and quiet, natural sensuality.",
+      "prompt": "9:16 vertical 鈥?editorial portrait, single subject. Soft black mist filter, subtle haze, gentle highlight bloom, muted tones. Minimal indoor space, clean background, slight texture. Young Korean woman, minimal makeup, natural skin texture. Outfit: fitted ribbed knit top or soft camisole layered under a loose shirt, paired with high-waisted shorts or skirt; fabric slightly clings to body shape, soft and natural. Hair: slightly messy, natural volume. Pose: sitting on floor with one leg bent and the other relaxed, body slightly leaning, shoulders not aligned, head tilted. Composition: subject slightly off-center, negative space present. Expression: calm, slightly distant, natural lips. Lighting: soft side light, gentle shadow falloff. Mood: understated, quiet, subtly sensual through natural body lines, relaxed and unposed. Quality: fine grain, slight softness, realistic look.",
+      "whyItWorks": [
+        "The black mist filter reference creates a specific dreamy look that the model can replicate.",
+        "Asymmetric pose details (bent leg, tilted head, unaligned shoulders) prevent stiff composition.",
+        "Negative space and off-center framing elevate the result from snapshot to editorial."
+      ],
+      "variables": [
+        "subject type",
+        "outfit layers",
+        "floor surface",
+        "light direction"
+      ],
+      "tips": [
+        "For stronger filter effect, add \"heavy bloom on highlights, lowered contrast\".",
+        "Switch to warm side light for a cozier, more intimate mood."
+      ],
+      "mediaAlt": "GPT Image 2 soft black mist editorial portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case14/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/soft-black-mist-editorial-portrait",
+      "image": "/prompt-library/images/037-soft-black-mist-editorial-portrait.jpg",
+      "imageBytes": 85124
+    },
+    {
+      "id": "soft-black-mist-idol-portrait",
+      "title": "Soft Black Mist Idol Portrait",
+      "sourceTitle": "Soft Black Mist Idol Portrait",
+      "category": "Portraits",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "idol",
+        "black mist filter"
+      ],
+      "summary": "A cute yet subtly sensual Korean idol portrait with diffused daylight and black mist filter softness.",
+      "prompt": "$1f",
+      "whyItWorks": [
+        "Window light with white curtains provides the soft, wrapping illumination idols are known for.",
+        "Describing the \"handheld feel\" adds authenticity that differentiates from studio shoots.",
+        "Balancing \"cute\" and \"subtle sensuality\" creates a nuanced emotional tone."
+      ],
+      "variables": [
+        "subject styling",
+        "outfit color",
+        "window type",
+        "expression mood"
+      ],
+      "tips": [
+        "For golden hour warmth, add \"warm sunset light filtering through sheer curtains\".",
+        "Increase the black mist effect by specifying \"faded shadows, bloom on all highlights\"."
+      ],
+      "mediaAlt": "GPT Image 2 soft black mist idol portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case16/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/soft-black-mist-idol-portrait",
+      "image": "/prompt-library/images/038-soft-black-mist-idol-portrait.jpg",
+      "imageBytes": 69514
+    },
+    {
+      "id": "fujifilm-couple-portrait",
+      "title": "Fujifilm Couple Portrait",
+      "sourceTitle": "Fujifilm Couple Portrait",
+      "category": "Portraits",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "couple",
+        "fujifilm aesthetic"
+      ],
+      "summary": "A romantic Fujifilm-style couple portrait capturing an intimate almost-kiss moment with analog warmth.",
+      "prompt": "$20",
+      "whyItWorks": [
+        "Specifying Fujifilm stock names (Pro 400H, Superia) guides color grading precisely.",
+        "The \"moment just before a kiss\" captures peak romantic tension without explicit content.",
+        "Two-subject prompts benefit from describing each person separately to avoid confusion."
+      ],
+      "variables": [
+        "couple styling",
+        "setting",
+        "film stock",
+        "emotional moment"
+      ],
+      "tips": [
+        "For outdoor versions, replace the window setting with \"cherry blossom park, dappled light\".",
+        "Add \"matching outfits\" for a more coordinated editorial couple look."
+      ],
+      "mediaAlt": "GPT Image 2 Fujifilm couple portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case17/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/fujifilm-couple-portrait",
+      "image": "/prompt-library/images/039-fujifilm-couple-portrait.jpg",
+      "imageBytes": 131424
+    },
+    {
+      "id": "ai-self-perception-portrait",
+      "title": "AI Self-Perception Portrait",
+      "sourceTitle": "AI Self-Perception Portrait",
+      "category": "Portraits",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "AI art",
+        "conceptual"
+      ],
+      "summary": "A meta prompt asking AI to generate its own perception of the user, producing unique conceptual portraits.",
+      "prompt": "Based on your understanding of me, generate an image of \"the me you know.\"",
+      "whyItWorks": [
+        "Meta prompts let the model exercise creative interpretation, often yielding surprising results.",
+        "The simplicity forces the model to fill in all visual details autonomously.",
+        "It works as a creative exercise to see how AI conceptualizes identity."
+      ],
+      "variables": [
+        "relationship context",
+        "mood directive",
+        "style constraint",
+        "medium"
+      ],
+      "tips": [
+        "Add context before this prompt (e.g., describe your personality or interests) for more personalized results.",
+        "Try variations like \"generate what you think I dream about\" for more abstract output."
+      ],
+      "mediaAlt": "GPT Image 2 AI self-perception portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case18/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/ai-self-perception-portrait",
+      "image": "/prompt-library/images/040-ai-self-perception-portrait.jpg",
+      "imageBytes": 186414
+    },
+    {
+      "id": "json-color-grading-ugc-model",
+      "title": "JSON Color Grading UGC Model",
+      "sourceTitle": "JSON Color Grading UGC Model",
+      "category": "Portraits",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "product photography",
+        "color grading"
+      ],
+      "summary": "A workflow prompt that uses JSON color analysis from a reference photo to create consistent UGC-style product shots.",
+      "prompt": "Analyze this photo and give me a detailed JSON prompt that recreates it. Break down the color grading and every exact color in the photo. Then use that JSON as a reference to generate a person holding the product. Save the generated photo as a character reference and attach it to every future generation for facial consistency. The JSON controls the lighting and color grading while the model handles the character.",
+      "whyItWorks": [
+        "JSON-structured prompts provide precise color and lighting specifications the model can follow.",
+        "Character reference chaining enables facial consistency across multiple product shots.",
+        "Separating color grading from character generation gives you independent control over each aspect."
+      ],
+      "variables": [
+        "reference photo",
+        "product type",
+        "color grading style",
+        "model pose"
+      ],
+      "tips": [
+        "Use Claude Opus for the initial JSON analysis 鈥?it produces more detailed visual breakdowns.",
+        "The biggest tell of AI photos is flat colors and grain; this method addresses both issues."
+      ],
+      "mediaAlt": "GPT Image 2 JSON color grading UGC model sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case77/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/json-color-grading-ugc-model",
+      "image": "/prompt-library/images/041-json-color-grading-ugc-model.jpg",
+      "imageBytes": 67039
+    },
+    {
+      "id": "green-tea-film-kit-product-shot",
+      "title": "Green Tea Film Kit Product Shot",
+      "sourceTitle": "Green Tea Film Kit Product Shot",
+      "category": "Portraits",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "product photography",
+        "skincare",
+        "commercial"
+      ],
+      "summary": "A hyper-realistic skincare product shot with pastel green tones, botanical accents, and clear branding.",
+      "prompt": "CALMING GREEN TEA Film Kit displayed frontally, the open box shows soft sage-green film pouches and translucent ampoules with matte silver caps, product placed centrally with clear branding CALMING GREEN TEA 鈥?7 Days to Soothed Skin, pastel green background with botanical graphic accents, three minimal icons (leaf, wave, balance) floating around the product to emphasize benefits, photographic, hyper detailed, ultra realistic, lifelike, 8k, high detail, soft professional lighting.",
+      "whyItWorks": [
+        "Central product placement with clear branding text creates a usable commercial layout.",
+        "Pastel green palette with botanical accents reinforces the calming skincare narrative.",
+        "Floating benefit icons add information hierarchy without cluttering the composition."
+      ],
+      "variables": [
+        "product name",
+        "branding text",
+        "color palette",
+        "benefit icons"
+      ],
+      "tips": [
+        "Keep branding text short (under 10 words) for better text rendering accuracy.",
+        "Replace botanical accents with geometric shapes for a more modern minimalist look."
+      ],
+      "mediaAlt": "GPT Image 2 green tea film kit product shot sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case78/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/green-tea-film-kit-product-shot",
+      "image": "/prompt-library/images/042-green-tea-film-kit-product-shot.jpg",
+      "imageBytes": 137399
+    },
+    {
+      "id": "saas-dashboard-laptop-mockup",
+      "title": "SaaS Dashboard Laptop Mockup",
+      "sourceTitle": "SaaS Dashboard Laptop Mockup",
+      "category": "Portraits",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "UI mockup",
+        "product photography",
+        "SaaS"
+      ],
+      "summary": "A hyper-realistic laptop mockup showing a polished SaaS dashboard with glassmorphism and analytics panels.",
+      "prompt": "A hyper-realistic UI/UX mockup displayed on a slim modern laptop placed on a minimal wooden desk with soft natural daylight. The screen shows a clean SaaS dashboard with elegant typography, glassmorphism cards, smooth gradients, subtle drop shadows, and neatly spaced components. Visible charts, analytics panels, sidebar navigation, and micro-interactions. Realistic macOS-style window frame, soft reflections on the screen, shallow depth of field, cozy workspace atmosphere, shot in photorealistic product photography style, ultra-detailed.",
+      "whyItWorks": [
+        "Specifying glassmorphism and gradients gives the model a clear modern UI style to follow.",
+        "Shallow depth of field on the workspace creates a professional product photography feel.",
+        "Including specific UI elements (charts, sidebar, analytics) prevents a generic empty screen."
+      ],
+      "variables": [
+        "dashboard type",
+        "laptop model",
+        "desk material",
+        "screen content"
+      ],
+      "tips": [
+        "For mobile mockups, replace \"laptop\" with \"iPhone on marble surface, centered composition\".",
+        "Add \"dark mode\" for a sleeker, more modern dashboard aesthetic."
+      ],
+      "mediaAlt": "GPT Image 2 SaaS dashboard laptop mockup sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case80/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/saas-dashboard-laptop-mockup",
+      "image": "/prompt-library/images/043-saas-dashboard-laptop-mockup.jpg",
+      "imageBytes": 130918
+    },
+    {
+      "id": "cinematic-dslr-mustang-portrait",
+      "title": "Cinematic DSLR Mustang Portrait",
+      "sourceTitle": "Cinematic DSLR Mustang Portrait",
+      "category": "Portraits",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "cinematic",
+        "luxury lifestyle"
+      ],
+      "summary": "An ultra-realistic aerial DSLR portrait of a young man with a Ford Mustang GT in a luxury villa driveway.",
+      "prompt": "$21",
+      "whyItWorks": [
+        "The high-angle aerial perspective creates a distinctive luxury editorial composition.",
+        "Extreme detail on both the car and subject ensures neither element is neglected.",
+        "Villa driveway setting with specific pavement and vegetation details grounds the scene in reality."
+      ],
+      "variables": [
+        "car model and color",
+        "subject outfit",
+        "driveway setting",
+        "camera angle"
+      ],
+      "tips": [
+        "For a night version, replace daylight with \"neon city reflections on wet pavement\".",
+        "Simplify the car description if fidelity is more important than specific model accuracy."
+      ],
+      "mediaAlt": "GPT Image 2 cinematic DSLR Mustang portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/portrait_case81/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/cinematic-dslr-mustang-portrait",
+      "image": "/prompt-library/images/044-cinematic-dslr-mustang-portrait.jpg",
+      "imageBytes": 207389
+    },
+    {
+      "id": "ink-curve-guangzhou-aesthetics-poster",
+      "title": "Ink-Curve Guangzhou Aesthetics Poster",
+      "sourceTitle": "Ink-Curve Guangzhou Aesthetics Poster",
+      "category": "Posters",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "poster",
+        "Chinese aesthetics",
+        "ink painting"
+      ],
+      "summary": "A new Chinese ink-style poster with a bold S-curve brushstroke revealing Guangzhou landmarks in cold-warm contrast.",
+      "prompt": "Pure deep black background, a bold and powerful ink calligraphy S-curve sweeping from one end of the canvas to the other, forming the visual backbone and narrative flow of the entire composition. Above the curve floats a translucent oriole bird with traditional architecture reflections and blue-green light streams inside its body. Along the curve, Guangzhou landmarks and classical buildings are arranged in staggered sequence, with white cranes and a lake in the foreground and layered mountain ranges in the distance. The overall piece uses non-linear perspective, cold tones as the dominant palette with warm accent touches, blending Eastern aesthetics with modern imagery, 8K ultra-HD rendering, 9:16 aspect ratio.",
+      "whyItWorks": [
+        "The S-curve creates a natural visual flow that guides the eye through the entire composition.",
+        "Non-linear perspective allows creative freedom while maintaining spatial coherence.",
+        "Cold-warm contrast palette creates depth and visual interest across the dark background."
+      ],
+      "variables": [
+        "city landmarks",
+        "ink curve style",
+        "color temperature",
+        "featured animal"
+      ],
+      "tips": [
+        "Replace Guangzhou landmarks with any city for instant adaptation.",
+        "For a lighter version, switch the black background to warm rice-paper white."
+      ],
+      "mediaAlt": "GPT Image 2 ink-curve Guangzhou aesthetics poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case12/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/ink-curve-guangzhou-aesthetics-poster",
+      "image": "/prompt-library/images/045-ink-curve-guangzhou-aesthetics-poster.jpg",
+      "imageBytes": 248146
+    },
+    {
+      "id": "guangdong-super-league-invitation-poster",
+      "title": "Guangdong Super League Invitation Poster",
+      "sourceTitle": "Guangdong Super League Invitation Poster",
+      "category": "Posters",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "poster",
+        "sports",
+        "Chinese design"
+      ],
+      "summary": "A dynamic sports poster for a football league with S-curve energy flow connecting city landmarks and cultural symbols.",
+      "prompt": "Guangdong Province City Football Super League invitation poster design, 9:16 aspect ratio. S-curve flowing composition with a glowing football and dynamic energy streams running through the canvas, integrating Canton Tower, Shenzhen Ping An Financial Center, Zhuhai Fisher Girl sculpture, Lingnan architecture, Foshan martial arts silhouettes, Zhongshan cultural symbols, Chaoshan Yingge dance, and Qingyuan mountain scenery along the flow. Modern national-trend high-end poster style with Chinese red as the main visual, blue-teal as secondary, golden highlights, complete Chinese typography layout and cinematic lighting.",
+      "whyItWorks": [
+        "The glowing football as the anchor element ties all cultural landmarks to the sports theme.",
+        "S-curve energy flow creates visual rhythm while accommodating diverse regional elements.",
+        "Chinese red dominance with blue-teal accents follows proven sports poster color theory."
+      ],
+      "variables": [
+        "sport type",
+        "regional landmarks",
+        "color scheme",
+        "event name"
+      ],
+      "tips": [
+        "Reduce the number of landmarks if the composition feels too crowded.",
+        "For international events, replace regional references with more universal sports imagery."
+      ],
+      "mediaAlt": "GPT Image 2 Guangdong Super League invitation poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case13/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/guangdong-super-league-invitation-poster",
+      "image": "/prompt-library/images/046-guangdong-super-league-invitation-poster.jpg",
+      "imageBytes": 226805
+    },
+    {
+      "id": "spring-2026-guangzhou-promo-poster",
+      "title": "Spring 2026 Guangzhou Promo Poster",
+      "sourceTitle": "Spring 2026 Guangzhou Promo Poster",
+      "category": "Posters",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "poster",
+        "city promotion",
+        "double exposure"
+      ],
+      "summary": "A festive yet elegant Guangzhou city poster with double exposure, S-curve flow, and red silk ribbon transformation.",
+      "prompt": "A festive yet elegant 2026 Guangzhou city promotional poster, 9:16 vertical, double exposure, S-curve flowing composition. Pure white textured background, in the lower-right corner a miniature figure in traditional Chinese dress waves a long red silk ribbon, the ribbon transforms into mountain ranges and rivers, overlaid with a panoramic view of Guangzhou featuring Canton Tower, Zhujiang New Town, Pearl River, cruise ships, ancient architecture, and Baiyun Mountain. Lower-left typography reads \"SPRING 2026\" with vertical slogan \"Millennium Trading Capital, Charming Guangzhou.\"",
+      "whyItWorks": [
+        "The silk-to-landscape transformation creates a magical visual metaphor connecting culture and city.",
+        "White background with large negative space keeps the complex content feeling fresh and refined.",
+        "Double exposure technique naturally blends traditional costume with modern cityscape."
+      ],
+      "variables": [
+        "city name",
+        "season",
+        "cultural figure",
+        "landmark buildings"
+      ],
+      "tips": [
+        "This template works for any city 鈥?replace landmarks and slogans to adapt.",
+        "For a darker mood, replace white background with deep navy and use golden accents."
+      ],
+      "mediaAlt": "GPT Image 2 spring 2026 Guangzhou promo poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case14/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/spring-2026-guangzhou-promo-poster",
+      "image": "/prompt-library/images/047-spring-2026-guangzhou-promo-poster.jpg",
+      "imageBytes": 244381
+    },
+    {
+      "id": "epic-silhouette-world-poster",
+      "title": "Epic Silhouette World Poster",
+      "sourceTitle": "Epic Silhouette World Poster",
+      "category": "Posters",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "poster",
+        "silhouette",
+        "watercolor"
+      ],
+      "summary": "A collectible epic poster where a complete world grows from a character side-profile silhouette.",
+      "prompt": "Collectible epic poster where a character side-profile silhouette contains a complete world and classic scenes growing from within. The overall style blends cinematic movie poster aesthetics with dreamy watercolor illustration, creating an atmosphere that is quiet, grand, sacred, and nostalgic, with paper grain texture, light fog effects, dry-brush strokes, and premium negative space.",
+      "whyItWorks": [
+        "The silhouette-as-container concept is visually striking and immediately recognizable.",
+        "Combining movie poster and watercolor styles creates a unique hybrid aesthetic.",
+        "Paper grain and dry-brush textures add physical, tactile quality to the digital image."
+      ],
+      "variables": [
+        "silhouette subject",
+        "world theme",
+        "color palette",
+        "texture style"
+      ],
+      "tips": [
+        "Specify the character (warrior, explorer, musician) for more targeted scene content.",
+        "Add \"warm sepia tones\" for a more nostalgic, vintage feel."
+      ],
+      "mediaAlt": "GPT Image 2 epic silhouette world poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case15/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/epic-silhouette-world-poster",
+      "image": "/prompt-library/images/048-epic-silhouette-world-poster.jpg",
+      "imageBytes": 215865
+    },
+    {
+      "id": "spring-guangzhou-city-poster",
+      "title": "Spring Guangzhou City Poster",
+      "sourceTitle": "Spring Guangzhou City Poster",
+      "category": "Posters",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "poster",
+        "city promotion",
+        "Chinese art"
+      ],
+      "summary": "A spring city promotional poster with double exposure S-curve, traditional dress figure, and Guangzhou panorama.",
+      "prompt": "$22",
+      "whyItWorks": [
+        "The silk-to-landscape metamorphosis creates a cinematic transition effect in a static image.",
+        "National-trend (guochao) styling blends traditional Chinese art with modern design sensibility.",
+        "Large white space prevents the detailed cityscape from overwhelming the composition."
+      ],
+      "variables": [
+        "city name",
+        "seasonal theme",
+        "landmark buildings",
+        "promotional slogan"
+      ],
+      "tips": [
+        "Test with fewer landmarks first, then add more if the composition supports it.",
+        "Replace the traditional dress with modern attire for a contemporary twist."
+      ],
+      "mediaAlt": "GPT Image 2 spring Guangzhou city poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case24/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/spring-guangzhou-city-poster",
+      "image": "/prompt-library/images/049-spring-guangzhou-city-poster.jpg",
+      "imageBytes": 285430
+    },
+    {
+      "id": "qiongqi-eastern-aesthetics-poster",
+      "title": "Qiongqi Eastern Aesthetics Poster",
+      "sourceTitle": "Qiongqi Eastern Aesthetics Poster",
+      "category": "Posters",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "poster",
+        "Chinese mythology",
+        "minimalist"
+      ],
+      "summary": "A minimalist new Chinese-style poster featuring the mythical beast Qiongqi with torn-paper effects and ink aesthetics.",
+      "prompt": "$23",
+      "whyItWorks": [
+        "Torn-paper effects create a three-dimensional feel that elevates flat poster design.",
+        "Mixing fluorescent blue with golden outlines creates a striking modern-traditional contrast.",
+        "Large white space with frame composition follows classical Chinese art principles."
+      ],
+      "variables": [
+        "mythical beast",
+        "ink color scheme",
+        "paper texture",
+        "calligraphy text"
+      ],
+      "tips": [
+        "Try other Chinese mythical beasts (Azure Dragon, White Tiger, Pixiu) for a series.",
+        "For a darker mood, replace the white paper with deep indigo background."
+      ],
+      "mediaAlt": "GPT Image 2 Qiongqi eastern aesthetics poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case26/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/qiongqi-eastern-aesthetics-poster",
+      "image": "/prompt-library/images/050-qiongqi-eastern-aesthetics-poster.jpg",
+      "imageBytes": 237014
+    },
+    {
+      "id": "science-encyclopedia-vertical-poster",
+      "title": "Science Encyclopedia Vertical Poster",
+      "sourceTitle": "Science Encyclopedia Vertical Poster",
+      "category": "Posters",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "poster",
+        "infographic",
+        "science"
+      ],
+      "summary": "A high-quality vertical science popularization encyclopedia image based on any theme.",
+      "prompt": "Generate a high-quality vertical science popularization encyclopedia image based on [Theme]. Include a clear beautiful main visual, several detail close-ups, multiple rounded modular information sections, clear title hierarchy with emphasis labels, concise but rich encyclopedia content, and visual scoring or Top 5 summary modules. Light clean background, soft colors, subtle shadows, refined small icons, rounded information boxes, neat layout. Information-dense but not crowded, like a real publishable, collectible science encyclopedia card, not an advertisement.",
+      "whyItWorks": [
+        "The modular layout instruction ensures organized, scannable content presentation.",
+        "Describing it as \"collectible\" rather than \"advertisement\" guides toward editorial quality.",
+        "Specifying rounded boxes, subtle shadows, and refined icons creates a modern infographic style."
+      ],
+      "variables": [
+        "theme topic",
+        "color palette",
+        "number of info sections",
+        "visual style"
+      ],
+      "tips": [
+        "Replace [Theme] with any subject 鈥?animals, space, technology, food science, etc.",
+        "For social media, add \"optimized for Instagram Stories 9:16 format\"."
+      ],
+      "mediaAlt": "GPT Image 2 science encyclopedia vertical poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case32/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/science-encyclopedia-vertical-poster",
+      "image": "/prompt-library/images/051-science-encyclopedia-vertical-poster.jpg",
+      "imageBytes": 235181
+    },
+    {
+      "id": "journey-to-the-west-chinese-comic",
+      "title": "Journey to the West Chinese Comic",
+      "sourceTitle": "Journey to the West Chinese Comic",
+      "category": "Posters",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "illustration",
+        "Chinese comic",
+        "classic literature"
+      ],
+      "summary": "A traditional Chinese comic book (lianhuanhua) style illustration of the Journey to the West.",
+      "prompt": "Illustrate \"Havoc in Heaven\" from Journey to the West in the style of traditional Chinese comic books (lianhuanhua / xiaorenshu). Use classic ink-line illustration technique with black outlines and traditional coloring, depicting the Monkey King battling celestial warriors in dynamic action poses. Maintain the authentic vintage Chinese comic book aesthetic with sequential storytelling panels.",
+      "whyItWorks": [
+        "Referencing \"lianhuanhua\" style gives the model a very specific visual tradition to follow.",
+        "Journey to the West is well-known enough for the model to generate accurate scene compositions.",
+        "Sequential panel format creates a narrative flow within a single image."
+      ],
+      "variables": [
+        "story scene",
+        "number of panels",
+        "ink style",
+        "character focus"
+      ],
+      "tips": [
+        "Specify a single dramatic moment if the model struggles with multiple panels.",
+        "Add \"aged paper texture, slightly yellowed\" for an authentic vintage feel."
+      ],
+      "mediaAlt": "GPT Image 2 Journey to the West Chinese comic sample",
+      "mediaUrl": "https://cdn.evolink.ai/poster_case33/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/journey-to-the-west-chinese-comic",
+      "image": "/prompt-library/images/052-journey-to-the-west-chinese-comic.jpg",
+      "imageBytes": 428050
+    },
+    {
+      "id": "chaos-notes-hidden-face-character-art",
+      "title": "Chaos Notes Hidden Face Character Art",
+      "sourceTitle": "Chaos Notes Hidden Face Character Art",
+      "category": "Character Design",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "character art",
+        "abstract",
+        "ink art"
+      ],
+      "summary": "An art piece where a character face emerges from chaotic handwritten notes, symbols, and ink marks on white paper.",
+      "prompt": "$24",
+      "whyItWorks": [
+        "The emergent-face technique creates a compelling visual puzzle that rewards close inspection.",
+        "Constraining to monochrome plus red accent ensures a cohesive, high-impact aesthetic.",
+        "Describing what NOT to do (no realistic portrait, no digital patterns) prevents common failure modes."
+      ],
+      "variables": [
+        "character identity",
+        "ink colors",
+        "text language",
+        "density pattern"
+      ],
+      "tips": [
+        "Provide a reference image of the character for better facial feature emergence.",
+        "For a cleaner version, reduce the chaotic density and increase white space."
+      ],
+      "mediaAlt": "GPT Image 2 chaos notes hidden face character art sample",
+      "mediaUrl": "https://cdn.evolink.ai/character_case9/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/chaos-notes-hidden-face-character-art",
+      "image": "/prompt-library/images/053-chaos-notes-hidden-face-character-art.jpg",
+      "imageBytes": 502920
+    },
+    {
+      "id": "four-panel-comic-ab-test",
+      "title": "Four-Panel Comic A/B Test",
+      "sourceTitle": "Four-Panel Comic A/B Test",
+      "category": "Community Showcase",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "comic",
+        "4-panel",
+        "humor"
+      ],
+      "summary": "A four-panel comic strip depicting how users have treated their AI, with humor and self-awareness.",
+      "prompt": "Draw a 4-panel comic strip depicting how I have treated you. First, produce an 800-character plot as text, then when I say \"draw it,\" create a 4-panel comic following that plot. The comic should be humorous, self-aware, and visually expressive, showing the evolution of a user-AI relationship across four sequential panels with clear visual storytelling and comedic timing.",
+      "whyItWorks": [
+        "The two-step process (plot first, then draw) gives the model time to plan a coherent narrative.",
+        "Four-panel format is a proven storytelling structure with natural comedic pacing.",
+        "Meta-humor about AI relationships is engaging and shareable content."
+      ],
+      "variables": [
+        "comic style",
+        "number of panels",
+        "theme",
+        "characters"
+      ],
+      "tips": [
+        "Specify the art style (manga, western comic, chibi) for more consistent results.",
+        "Keep dialogue minimal 鈥?visual storytelling works better in generated comics."
+      ],
+      "mediaAlt": "GPT Image 2 four-panel comic A/B test sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case16/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/four-panel-comic-ab-test",
+      "image": "/prompt-library/images/054-four-panel-comic-ab-test.jpg",
+      "imageBytes": 237089
+    },
+    {
+      "id": "silhouette-universe-narrative-poster",
+      "title": "Silhouette Universe Narrative Poster",
+      "sourceTitle": "Silhouette Universe Narrative Poster",
+      "category": "Community Showcase",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "poster",
+        "silhouette",
+        "narrative art"
+      ],
+      "summary": "A collectible narrative poster where a complete thematic world grows within a symbolic silhouette contour.",
+      "prompt": "$25",
+      "whyItWorks": [
+        "Anti-pattern instructions (avoid common containers) push the model toward creative solutions.",
+        "The layered narrative world requirement ensures rich, explorable visual content.",
+        "Watercolor and print texture specifications add physical, tactile quality."
+      ],
+      "variables": [
+        "theme",
+        "contour shape",
+        "color palette",
+        "narrative world elements"
+      ],
+      "tips": [
+        "Specify the theme clearly 鈥?vague themes produce generic results.",
+        "For a series, use the same template with different themes to create a collectible set."
+      ],
+      "mediaAlt": "GPT Image 2 silhouette universe narrative poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case23/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/silhouette-universe-narrative-poster",
+      "image": "/prompt-library/images/055-silhouette-universe-narrative-poster.jpg",
+      "imageBytes": 272747
+    },
+    {
+      "id": "lion-camel-ridge-dark-myth-scene",
+      "title": "Lion Camel Ridge Dark Myth Scene",
+      "sourceTitle": "Lion Camel Ridge Dark Myth Scene",
+      "category": "Community Showcase",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "dark fantasy",
+        "Chinese mythology",
+        "epic scene"
+      ],
+      "summary": "A dark, mysterious Chinese-style scene of the Monkey King approaching the three demon kings on massive thrones.",
+      "prompt": "Chinese weird dark mysterious style blended with Chinese aesthetics, perfect detail, multiple pipeline rendering, perfect modeling. Journey to the West background, Lion Camel Ridge, thousands of demons and monsters, the Elephant King in heavy armor sitting on a giant throne on the left, the Lion King in heavy armor sitting on a giant throne in the center, the Garuda King in heavy armor sitting on a giant throne on the right. A tiny Sun Wukong facing away from the camera, carrying his golden staff walking forward. Sun Wukong wears armor. Low-angle ground-level shot, telephoto lens, strong shadows. Extreme detail rendering, multiple revisions, correct perspective and subject lines, exquisite details.",
+      "whyItWorks": [
+        "Scale contrast between tiny hero and massive thrones creates epic visual tension.",
+        "Low-angle telephoto composition enhances the imposing, threatening atmosphere.",
+        "Specifying each throne position prevents the model from merging the three kings together."
+      ],
+      "variables": [
+        "mythological scene",
+        "number of antagonists",
+        "hero character",
+        "camera angle"
+      ],
+      "tips": [
+        "Add \"volumetric fog and dust particles\" for extra atmospheric depth.",
+        "For brighter versions, replace dark mysterious style with \"golden palace lighting\"."
+      ],
+      "mediaAlt": "GPT Image 2 Lion Camel Ridge dark myth scene sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case29/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/lion-camel-ridge-dark-myth-scene",
+      "image": "/prompt-library/images/056-lion-camel-ridge-dark-myth-scene.jpg",
+      "imageBytes": 149446
+    },
+    {
+      "id": "counter-strike-terraria-mashup",
+      "title": "Counter-Strike x Terraria Mashup",
+      "sourceTitle": "Counter-Strike x Terraria Mashup",
+      "category": "Community Showcase",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "gaming",
+        "mashup",
+        "screenshot"
+      ],
+      "summary": "A creative game mashup combining Counter-Strike gameplay with Terraria pixel art style.",
+      "prompt": "Counter-Strike in-game screenshot, mixed with Terraria. Combine the first-person shooter perspective and tactical gameplay elements of Counter-Strike with the 2D pixel art, block-based world, and colorful aesthetic of Terraria. Create a hybrid visual that feels like both games merged into one scene.",
+      "whyItWorks": [
+        "Game mashup prompts leverage the model's knowledge of both visual styles.",
+        "Contrasting aesthetics (3D FPS + 2D pixel art) create a surprising and shareable result.",
+        "Simple, clear mashup instructions let the model make creative decisions about blending."
+      ],
+      "variables": [
+        "game 1",
+        "game 2",
+        "scene type",
+        "perspective"
+      ],
+      "tips": [
+        "Try other unlikely game combinations for creative results.",
+        "Add \"HUD elements from both games visible\" for extra detail."
+      ],
+      "mediaAlt": "GPT Image 2 Counter-Strike Terraria mashup sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case30/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/counter-strike-terraria-mashup",
+      "image": "/prompt-library/images/057-counter-strike-terraria-mashup.jpg",
+      "imageBytes": 179464
+    },
+    {
+      "id": "pre-war-japan-lab-minecraft-screenshot",
+      "title": "Pre-War Japan Lab Minecraft Screenshot",
+      "sourceTitle": "Pre-War Japan Lab Minecraft Screenshot",
+      "category": "Community Showcase",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "gaming",
+        "Minecraft",
+        "historical"
+      ],
+      "summary": "A Minecraft screenshot depicting exploration of a mysterious pre-war Japanese research laboratory.",
+      "prompt": "Create a Minecraft in-game screenshot image of exploring a mysterious pre-war Japanese research laboratory. The scene should combine Minecraft's block-based aesthetic with eerie, atmospheric elements of an abandoned 1930s-1940s Japanese lab 鈥?dim lighting, strange equipment, research notes, and a sense of discovery and unease. Maintain authentic Minecraft visual style with block textures and characteristic lighting.",
+      "whyItWorks": [
+        "Combining Minecraft aesthetics with historical settings creates an uncanny, engaging contrast.",
+        "The \"exploration\" framing gives the model a clear narrative context for composition.",
+        "Pre-war Japanese lab setting provides specific architectural and atmospheric references."
+      ],
+      "variables": [
+        "game style",
+        "historical period",
+        "location type",
+        "mood"
+      ],
+      "tips": [
+        "Add \"first-person POV with hotbar visible\" for more authentic Minecraft screenshots.",
+        "Try other historical settings (Egyptian tomb, medieval castle) for variety."
+      ],
+      "mediaAlt": "GPT Image 2 pre-war Japan lab Minecraft screenshot sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case31/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/pre-war-japan-lab-minecraft-screenshot",
+      "image": "/prompt-library/images/058-pre-war-japan-lab-minecraft-screenshot.jpg",
+      "imageBytes": 156182
+    },
+    {
+      "id": "forged-masterpiece-prompt-test",
+      "title": "Forged Masterpiece Prompt Test",
+      "sourceTitle": "Forged Masterpiece Prompt Test",
+      "category": "Community Showcase",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "art reproduction",
+        "classical art",
+        "benchmark"
+      ],
+      "summary": "A test prompt to see how well the model can reproduce classical masterpiece paintings.",
+      "prompt": "Help me generate a realistic reproduction of a famous classical painting masterpiece. Create an authentic-looking artwork that captures the original's composition, color palette, brushwork technique, aging effects, and period-appropriate materials. The result should look like a genuine historical artifact with natural patina, canvas texture, and period-correct framing.",
+      "whyItWorks": [
+        "Testing art reproduction reveals the model's understanding of classical painting techniques.",
+        "Requesting aging effects and canvas texture adds physical authenticity to digital output.",
+        "This prompt benchmarks the model's knowledge of art history and technique."
+      ],
+      "variables": [
+        "art period",
+        "painting style",
+        "aging level",
+        "canvas type"
+      ],
+      "tips": [
+        "Specify the exact painting or artist for more accurate reproductions.",
+        "Add \"museum photograph with gallery lighting\" for a contextual presentation."
+      ],
+      "mediaAlt": "GPT Image 2 forged masterpiece prompt test sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case32/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/forged-masterpiece-prompt-test",
+      "image": "/prompt-library/images/059-forged-masterpiece-prompt-test.jpg",
+      "imageBytes": 281532
+    },
+    {
+      "id": "multi-concept-battle-poster-set",
+      "title": "Multi-Concept Battle Poster Set",
+      "sourceTitle": "Multi-Concept Battle Poster Set",
+      "category": "Community Showcase",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "poster",
+        "gaming",
+        "multi-concept"
+      ],
+      "summary": "A multi-concept prompt generating game battle posters, K-pop album covers, and character relationship maps.",
+      "prompt": "Generate a game battle poster featuring Mai Shiranui versus Diao Chan in an epic confrontation, with dramatic action poses, energy effects, and fighting game aesthetics. Combine Eastern and Western character design elements with high-impact visual composition, dynamic lighting, and tournament poster typography.",
+      "whyItWorks": [
+        "Cross-cultural character matchups create unique and unexpected visual combinations.",
+        "Battle poster format provides clear compositional structure (symmetrical face-off).",
+        "Fighting game aesthetics are well-represented in the model's training data."
+      ],
+      "variables": [
+        "character pairing",
+        "battle setting",
+        "energy effects",
+        "poster style"
+      ],
+      "tips": [
+        "For cleaner results, focus on just two characters rather than multiple concepts.",
+        "Add \"versus logo between characters\" for authentic fighting game poster feel."
+      ],
+      "mediaAlt": "GPT Image 2 multi-concept battle poster set sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case33/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/multi-concept-battle-poster-set",
+      "image": "/prompt-library/images/060-multi-concept-battle-poster-set.jpg",
+      "imageBytes": 205352
+    },
+    {
+      "id": "rust-in-game-screenshot",
+      "title": "Rust In-Game Screenshot",
+      "sourceTitle": "Rust In-Game Screenshot",
+      "category": "Community Showcase",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "gaming",
+        "screenshot",
+        "survival game"
+      ],
+      "summary": "A realistic-looking in-game screenshot from the survival game Rust.",
+      "prompt": "An in-game screenshot of Rust. Capture the survival game's distinctive visual style with its harsh environment, makeshift structures, rugged terrain, and characteristic lighting. Include typical gameplay elements like base buildings, resource gathering areas, and the game's signature post-apocalyptic wilderness atmosphere.",
+      "whyItWorks": [
+        "Simple, direct game screenshot requests often produce surprisingly accurate results.",
+        "Rust's distinctive visual style is well-known enough for the model to replicate.",
+        "Adding gameplay elements grounds the image in authentic game context."
+      ],
+      "variables": [
+        "game title",
+        "scene type",
+        "time of day",
+        "HUD visibility"
+      ],
+      "tips": [
+        "Add \"4K, ultra settings, ray tracing\" for higher fidelity renders.",
+        "Specify a particular moment (raid, sunset base view) for more dynamic compositions."
+      ],
+      "mediaAlt": "GPT Image 2 Rust in-game screenshot sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case34/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/rust-in-game-screenshot",
+      "image": "/prompt-library/images/061-rust-in-game-screenshot.jpg",
+      "imageBytes": 235608
+    },
+    {
+      "id": "sam-altman-bear-selfie",
+      "title": "Sam Altman Bear Selfie",
+      "sourceTitle": "Sam Altman Bear Selfie",
+      "category": "Community Showcase",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "humor",
+        "celebrity",
+        "creative"
+      ],
+      "summary": "A humorous selfie of Sam Altman riding a bear, testing creative and absurd scene generation.",
+      "prompt": "Generate image: Selfie of Sam Altman riding a bear. The image should look like a casual selfie taken at arm's length, with Sam Altman in the foreground and a large bear beneath him, set in a natural outdoor environment. Maintain a humorous, lighthearted tone with realistic photographic quality.",
+      "whyItWorks": [
+        "Absurd combinations with well-known figures produce highly shareable, humorous content.",
+        "The selfie format adds a casual, relatable quality to the surreal scene.",
+        "Minimal prompts with clear absurd intent often produce the most entertaining results."
+      ],
+      "variables": [
+        "public figure",
+        "animal",
+        "selfie style",
+        "background"
+      ],
+      "tips": [
+        "Add \"transparent background\" as a follow-up edit for sticker-style output.",
+        "Try other absurd combinations 鈥?the more unexpected, the more engaging."
+      ],
+      "mediaAlt": "GPT Image 2 Sam Altman bear selfie sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case35/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/sam-altman-bear-selfie",
+      "image": "/prompt-library/images/062-sam-altman-bear-selfie.jpg",
+      "imageBytes": 181812
+    },
+    {
+      "id": "among-us-realistic-screenshot",
+      "title": "Among Us Realistic Screenshot",
+      "sourceTitle": "Among Us Realistic Screenshot",
+      "category": "Community Showcase",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "gaming",
+        "Among Us",
+        "realistic"
+      ],
+      "summary": "A precise realistic render of an Among Us in-game screenshot.",
+      "prompt": "Generate a precise realistic in-game image of Among Us. Maintain the game's distinctive character design (bean-shaped astronauts, colored spacesuits, visors) but render everything with realistic textures, lighting, and materials. Include typical game elements like the spaceship interior, task stations, and the characteristic atmosphere of suspicion and teamwork.",
+      "whyItWorks": [
+        "Translating a simple cartoon game into realistic rendering creates an intriguing visual contrast.",
+        "Among Us characters are iconic and simple enough for the model to render accurately.",
+        "The gap between original art style and realistic rendering is what makes the result compelling."
+      ],
+      "variables": [
+        "game title",
+        "rendering style",
+        "scene type",
+        "character count"
+      ],
+      "tips": [
+        "Specify \"impostor moment\" or \"emergency meeting\" for more dramatic scenes.",
+        "Try \"photorealistic Unreal Engine 5 render\" for maximum visual upgrade."
+      ],
+      "mediaAlt": "GPT Image 2 Among Us realistic screenshot sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case36/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/among-us-realistic-screenshot",
+      "image": "/prompt-library/images/063-among-us-realistic-screenshot.jpg",
+      "imageBytes": 157724
+    },
+    {
+      "id": "retro-programming-museum-cartoon",
+      "title": "Retro Programming Museum Cartoon",
+      "sourceTitle": "Retro Programming Museum Cartoon",
+      "category": "Community Showcase",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "cartoon",
+        "programming",
+        "humor"
+      ],
+      "summary": "A humorous 2D cartoon of a programmer demonstrating C language in a computer museum while visitors watch.",
+      "prompt": "In a computer museum, a programmer stands at the center of the exhibition hall demonstrating C language programming while many visitors watch. The screen displays clearly visible code. A sign next to them reads \"Ancient Programming, Live Performance.\" 2D cartoon art style, 16:9 aspect ratio. The scene should be humorous and charming, with engaged spectators showing various reactions of amazement, confusion, and fascination.",
+      "whyItWorks": [
+        "The museum setting frames programming as archaeology, creating instant humor.",
+        "Visible code on screen and the \"Ancient Programming\" sign add layered comedy.",
+        "Diverse spectator reactions bring life and narrative to the scene."
+      ],
+      "variables": [
+        "programming language",
+        "museum theme",
+        "sign text",
+        "art style"
+      ],
+      "tips": [
+        "Replace C with other \"ancient\" technologies (assembly, COBOL, punch cards) for variations.",
+        "Add \"museum gift shop selling floppy disk souvenirs\" for extra detail."
+      ],
+      "mediaAlt": "GPT Image 2 retro programming museum cartoon sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case37/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/retro-programming-museum-cartoon",
+      "image": "/prompt-library/images/064-retro-programming-museum-cartoon.jpg",
+      "imageBytes": 217414
+    },
+    {
+      "id": "14th-dimension-projection-scene",
+      "title": "14th-Dimension Projection Scene",
+      "sourceTitle": "14th-Dimension Projection Scene",
+      "category": "Community Showcase",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "surreal",
+        "abstract",
+        "dimensional"
+      ],
+      "summary": "A surreal dusk gathering with multiple imaginary projections aligned in the 14th dimension.",
+      "prompt": "A dusk shindig with multiple fake imagination projections all aligned in the 14th dimensions. Create a surreal scene where overlapping translucent projections of impossible geometries and imaginary spaces converge at a twilight gathering, with beings or figures casually interacting across multiple dimensional planes simultaneously, bathed in the warm fading light of dusk.",
+      "whyItWorks": [
+        "Abstract dimensional concepts push the model into genuinely creative territory.",
+        "The \"dusk shindig\" framing grounds the abstract concept in a relatable social setting.",
+        "Translucent projections and impossible geometries create visually rich, layered compositions."
+      ],
+      "variables": [
+        "dimensional count",
+        "time of day",
+        "gathering type",
+        "projection content"
+      ],
+      "tips": [
+        "The more abstract the prompt, the more varied the results 鈥?generate multiple versions.",
+        "Add \"visible dimensional grid lines\" for a more structured sci-fi aesthetic."
+      ],
+      "mediaAlt": "GPT Image 2 14th-dimension projection scene sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case38/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/14th-dimension-projection-scene",
+      "image": "/prompt-library/images/065-14th-dimension-projection-scene.jpg",
+      "imageBytes": 217384
+    },
+    {
+      "id": "sam-altman-baseball-broadcast",
+      "title": "Sam Altman Baseball Broadcast",
+      "sourceTitle": "Sam Altman Baseball Broadcast",
+      "category": "Community Showcase",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "humor",
+        "celebrity",
+        "sports"
+      ],
+      "summary": "A humorous TV broadcast screenshot of Sam Altman batting in a Major League game.",
+      "prompt": "Sam Altman as a Major League Baseball player holding a bat in batting stance. Compose the image as a typical television broadcast screen layout with score graphics, network bug, and broadcast camera angle from the standard center-field camera position. Include realistic stadium atmosphere, broadcast overlay graphics, and the characteristic look of a live sports TV feed.",
+      "whyItWorks": [
+        "TV broadcast framing adds authenticity and familiarity to the surreal concept.",
+        "Sports broadcast overlay graphics create a specific, recognizable visual format.",
+        "The contrast between tech CEO and professional athlete creates instant humor."
+      ],
+      "variables": [
+        "public figure",
+        "sport",
+        "broadcast style",
+        "stadium"
+      ],
+      "tips": [
+        "Specify the exact broadcast network style for more authentic overlay graphics.",
+        "Add \"instant replay angle\" or \"slow motion\" for alternative broadcast moments."
+      ],
+      "mediaAlt": "GPT Image 2 Sam Altman baseball broadcast sample",
+      "mediaUrl": "https://cdn.evolink.ai/comparison_case39/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/sam-altman-baseball-broadcast",
+      "image": "/prompt-library/images/066-sam-altman-baseball-broadcast.jpg",
+      "imageBytes": 253686
+    },
+    {
+      "id": "youtube-thumbnail-generator",
+      "title": "YouTube Thumbnail Generator",
+      "sourceTitle": "YouTube Thumbnail Generator",
+      "category": "Community Showcase",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "thumbnail",
+        "YouTube",
+        "marketing"
+      ],
+      "summary": "A prompt that generates YouTube thumbnails based on video content and existing frame references.",
+      "prompt": "Based on the video content and this current frame, generate a YouTube thumbnail that fits the video. Reference the style of the provided image but customize the branding elements. Create a high-impact thumbnail with bold text, expressive facial expression or key visual, bright contrasting colors, and clear visual hierarchy optimized for small display sizes. The thumbnail should immediately communicate the video topic and compel clicks.",
+      "whyItWorks": [
+        "Reference-based generation ensures the thumbnail matches the actual video content.",
+        "Specifying \"optimized for small display sizes\" guides the model toward bold, readable designs.",
+        "YouTube thumbnail aesthetics are well-represented in the model's training data."
+      ],
+      "variables": [
+        "video topic",
+        "brand logo",
+        "text overlay",
+        "color scheme"
+      ],
+      "tips": [
+        "Keep text to 3-5 words maximum for thumbnail readability.",
+        "Use high contrast between text and background for visibility at small sizes."
+      ],
+      "mediaAlt": "GPT Image 2 YouTube thumbnail generator sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case61/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/youtube-thumbnail-generator",
+      "image": "/prompt-library/images/067-youtube-thumbnail-generator.jpg",
+      "imageBytes": 73560
+    },
+    {
+      "id": "most-significant-event-of-2020",
+      "title": "Most Significant Event of 2020",
+      "sourceTitle": "Most Significant Event of 2020",
+      "category": "Community Showcase",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "historical",
+        "conceptual",
+        "editorial"
+      ],
+      "summary": "A conceptual prompt asking the model to visualize the most significant event of a specific year.",
+      "prompt": "Generate an image of the most significant event of 2020. Create a powerful, editorial-quality visualization that captures the defining moment, mood, and global impact of the year's most important event. The image should be emotionally resonant, historically accurate in its references, and composed with journalistic gravitas.",
+      "whyItWorks": [
+        "Year-based prompts test the model's knowledge and ability to synthesize historical events.",
+        "The model can identify widely recognized events and create appropriate visual representations.",
+        "Editorial framing encourages a serious, impactful composition."
+      ],
+      "variables": [
+        "year",
+        "editorial style",
+        "mood",
+        "perspective"
+      ],
+      "tips": [
+        "Try different years to create a timeline series of significant events.",
+        "Add \"Time Magazine cover style\" for a more specific editorial format."
+      ],
+      "mediaAlt": "GPT Image 2 most significant event of 2020 sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case65/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/most-significant-event-of-2020",
+      "image": "/prompt-library/images/068-most-significant-event-of-2020.jpg",
+      "imageBytes": 141342
+    },
+    {
+      "id": "autobots-lunar-base-assembly",
+      "title": "Autobots Lunar Base Assembly",
+      "sourceTitle": "Autobots Lunar Base Assembly",
+      "category": "Community Showcase",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "sci-fi",
+        "Transformers",
+        "epic scene"
+      ],
+      "summary": "An epic scene of all Autobots assembled at a lunar base with Earth suspended in the starry background.",
+      "prompt": "All Autobots assembled at a lunar base, Earth suspended in the starry sky behind them, Cybertronian flag flying proudly. Create an epic wide-angle composition showing the full roster of Autobot characters in heroic poses on the lunar surface, with detailed mech designs, dramatic lighting from Earth's glow, and a sense of unity and determination. Include recognizable characters like Optimus Prime at the center, with the lunar landscape and space environment rendered in cinematic detail.",
+      "whyItWorks": [
+        "Well-known franchise characters provide strong visual references for the model.",
+        "Earth as backdrop creates a powerful sense of scale and cosmic significance.",
+        "Group assembly shots with a clear leader at center follow proven poster composition."
+      ],
+      "variables": [
+        "franchise",
+        "location",
+        "backdrop",
+        "central character"
+      ],
+      "tips": [
+        "Reduce the number of characters if individual detail is more important than group scale.",
+        "Add \"movie poster typography with title\" for a complete poster layout."
+      ],
+      "mediaAlt": "GPT Image 2 Autobots lunar base assembly sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case111/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/autobots-lunar-base-assembly",
+      "image": "/prompt-library/images/069-autobots-lunar-base-assembly.jpg",
+      "imageBytes": 258135
+    },
+    {
+      "id": "most-significant-event-of-2001",
+      "title": "Most Significant Event of 2001",
+      "sourceTitle": "Most Significant Event of 2001",
+      "category": "Community Showcase",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "historical",
+        "conceptual",
+        "editorial"
+      ],
+      "summary": "A conceptual visualization of the most significant event of 2001.",
+      "prompt": "Generate an image of the most significant event of 2001. Create a powerful editorial visualization that captures the defining moment of that year with journalistic composition, dramatic atmosphere, and emotional weight that reflects the global impact.",
+      "whyItWorks": [
+        "Year-based prompts reveal how the model interprets and prioritizes historical events.",
+        "The editorial framing ensures a serious, publication-worthy composition.",
+        "Simple prompts with strong intent produce focused, impactful results."
+      ],
+      "variables": [
+        "year",
+        "editorial style",
+        "perspective",
+        "mood"
+      ],
+      "tips": [
+        "Create a decade series by generating one image per year for a visual timeline.",
+        "Add \"photojournalism style\" for a more documentary aesthetic."
+      ],
+      "mediaAlt": "GPT Image 2 most significant event of 2001 sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case67/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/most-significant-event-of-2001",
+      "image": "/prompt-library/images/070-most-significant-event-of-2001.jpg",
+      "imageBytes": 183563
+    },
+    {
+      "id": "most-significant-event-of-2025",
+      "title": "Most Significant Event of 2025",
+      "sourceTitle": "Most Significant Event of 2025",
+      "category": "Community Showcase",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "historical",
+        "conceptual",
+        "editorial"
+      ],
+      "summary": "A conceptual visualization of the most significant event of 2025.",
+      "prompt": "Generate an image of the most significant event of 2025. Create a compelling editorial visualization that captures the defining moment and its global significance with journalistic composition, dramatic lighting, and emotional resonance.",
+      "whyItWorks": [
+        "Testing with recent years reveals how the model interprets current events.",
+        "Simple year-based prompts produce varied and often surprising interpretations.",
+        "The editorial framing ensures a polished, publication-quality result."
+      ],
+      "variables": [
+        "year",
+        "editorial tone",
+        "visual style",
+        "perspective"
+      ],
+      "tips": [
+        "Compare results across different models for interesting interpretive differences.",
+        "Add geographic context (\"from the perspective of Asia\") for regional variations."
+      ],
+      "mediaAlt": "GPT Image 2 most significant event of 2025 sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case69/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/most-significant-event-of-2025",
+      "image": "/prompt-library/images/071-most-significant-event-of-2025.jpg",
+      "imageBytes": 209879
+    },
+    {
+      "id": "personal-profile-infographic",
+      "title": "Personal Profile Infographic",
+      "sourceTitle": "Personal Profile Infographic",
+      "category": "Community Showcase",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "infographic",
+        "personal branding",
+        "comic style"
+      ],
+      "summary": "A personalized infographic portrait generated from AI's knowledge of the user, in Franco-Belgian comic style.",
+      "prompt": "Use everything you know about me and create an infographic representing me. Do it in Franco-Belgian comic book style. Include character illustration, key personality traits, skills, interests, and fun facts arranged in an engaging infographic layout with comic-style panels, speech bubbles, and decorative elements. The overall design should feel like a character introduction page from a European graphic novel.",
+      "whyItWorks": [
+        "Franco-Belgian comic style gives a specific, recognizable aesthetic direction.",
+        "Infographic format provides clear structural guidelines for information organization.",
+        "Personal context makes each generation unique and engaging for the user."
+      ],
+      "variables": [
+        "art style",
+        "information categories",
+        "layout format",
+        "personality traits"
+      ],
+      "tips": [
+        "Provide context about yourself before this prompt for more personalized results.",
+        "Try \"manga style\" or \"Pixar character sheet\" for different visual interpretations."
+      ],
+      "mediaAlt": "GPT Image 2 personal profile infographic sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case73/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/personal-profile-infographic",
+      "image": "/prompt-library/images/072-personal-profile-infographic.jpg",
+      "imageBytes": 380956
+    },
+    {
+      "id": "360-equirectangular-panorama",
+      "title": "360 Equirectangular Panorama",
+      "sourceTitle": "360 Equirectangular Panorama",
+      "category": "Community Showcase",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "panorama",
+        "360 VR",
+        "equirectangular"
+      ],
+      "summary": "A 360-degree equirectangular projection image suitable for VR panorama viewers.",
+      "prompt": "Generate a 360-degree equirectangular (cylindrical equidistant projection) image in 2:1 aspect ratio. The image should be a seamless panoramic view that wraps correctly when viewed in an online 360 panorama VR viewer. Include a richly detailed environment with consistent lighting across the full 360-degree field of view, ensuring the left and right edges connect seamlessly.",
+      "whyItWorks": [
+        "Specifying \"equirectangular\" and \"2:1 ratio\" gives the model the exact projection format needed.",
+        "Mentioning VR viewer compatibility encourages proper edge-to-edge continuity.",
+        "The technical projection name helps the model access training data from actual 360 photography."
+      ],
+      "variables": [
+        "environment type",
+        "lighting conditions",
+        "time of day",
+        "detail level"
+      ],
+      "tips": [
+        "Test the output in an actual 360 panorama viewer to check for seam issues.",
+        "Interior scenes often produce better equirectangular results than complex outdoor landscapes."
+      ],
+      "mediaAlt": "GPT Image 2 360 equirectangular panorama sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case74/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/360-equirectangular-panorama",
+      "image": "/prompt-library/images/073-360-equirectangular-panorama.jpg",
+      "imageBytes": 109123
+    },
+    {
+      "id": "personal-knowledge-infographic-portrait",
+      "title": "Personal Knowledge Infographic Portrait",
+      "sourceTitle": "Personal Knowledge Infographic Portrait",
+      "category": "Community Showcase",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "infographic",
+        "anime",
+        "personal branding"
+      ],
+      "summary": "A cartoon anime-style infographic portrait created from AI's knowledge of the user.",
+      "prompt": "Knowing everything you know about me, create an infographic of me. Make an image in cartoon anime style. Include a stylized character portrait, key attributes, skills, personality traits, and interests organized in an attractive infographic layout with anime-inspired visual elements, icons, and decorative frames.",
+      "whyItWorks": [
+        "Anime style provides a well-defined aesthetic that the model can consistently execute.",
+        "Personal infographic format creates engagement through self-discovery.",
+        "Combining character art with data visualization creates a novel hybrid format."
+      ],
+      "variables": [
+        "art style",
+        "information categories",
+        "color scheme",
+        "layout"
+      ],
+      "tips": [
+        "Share your interests and background before this prompt for better personalization.",
+        "Try \"Studio Ghibli style\" or \"chibi style\" for different anime aesthetics."
+      ],
+      "mediaAlt": "GPT Image 2 personal knowledge infographic portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case76/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/personal-knowledge-infographic-portrait",
+      "image": "/prompt-library/images/074-personal-knowledge-infographic-portrait.jpg",
+      "imageBytes": 254066
+    },
+    {
+      "id": "lime-drug-design-infographic",
+      "title": "LIME Drug Design Infographic",
+      "sourceTitle": "LIME Drug Design Infographic",
+      "category": "Community Showcase",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "infographic",
+        "science",
+        "pharmaceutical"
+      ],
+      "summary": "A detailed scientific infographic about LIME drug design methodology.",
+      "prompt": "Research LIME Drug Design and make a detailed infographic about it. Include molecular structures, the LIME methodology workflow, key benefits and applications, comparison charts, and relevant statistics. Use a clean scientific layout with proper section hierarchy, molecular diagrams, flowcharts, and a professional color scheme suitable for pharmaceutical research communication.",
+      "whyItWorks": [
+        "Scientific infographic prompts test the model's ability to visualize complex technical concepts.",
+        "The model can generate plausible scientific diagrams and data visualizations.",
+        "Research-oriented prompts produce content that looks authoritative and informative."
+      ],
+      "variables": [
+        "research topic",
+        "diagram types",
+        "color scheme",
+        "information density"
+      ],
+      "tips": [
+        "Note that generated scientific data may not be accurate 鈥?use for layout inspiration only.",
+        "Add \"Nature journal figure style\" for a more academic aesthetic."
+      ],
+      "mediaAlt": "GPT Image 2 LIME drug design infographic sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case83/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/lime-drug-design-infographic",
+      "image": "/prompt-library/images/075-lime-drug-design-infographic.jpg",
+      "imageBytes": 249801
+    },
+    {
+      "id": "lu-bu-boss-design-sheet",
+      "title": "Lu Bu Boss Design Sheet",
+      "sourceTitle": "Lu Bu Boss Design Sheet",
+      "category": "Community Showcase",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "character design",
+        "game art",
+        "Chinese mythology"
+      ],
+      "summary": "A game boss design sheet for Lu Bu with Red Hare horse, Sky Piercer halberd, and dark evolution dual-form comparison.",
+      "prompt": "Lu Bu game boss design sheet, featuring Red Hare horse and Sky Piercer halberd (Fang Tian Hua Ji), dark evolution form with dual-form comparison layout. Show the base form and evolved dark form side by side, with detailed armor design, weapon specifications, and the iconic warhorse. Include design notes, color palette, and scale reference. The overall style should blend historical Three Kingdoms character design with dark fantasy game aesthetics, featuring ornate armor details, glowing dark energy effects on the evolved form, and dramatic pose compositions.",
+      "whyItWorks": [
+        "Dual-form comparison is a proven game design presentation format.",
+        "Lu Bu is an iconic character with strong visual references the model can draw from.",
+        "Dark evolution themes add visual drama through contrasting base and upgraded forms."
+      ],
+      "variables": [
+        "character name",
+        "weapon type",
+        "evolution theme",
+        "design sheet layout"
+      ],
+      "tips": [
+        "Add \"turnaround view\" for more comprehensive character design documentation.",
+        "Specify \"Dark Souls aesthetic\" for a more western dark fantasy interpretation."
+      ],
+      "mediaAlt": "GPT Image 2 Lu Bu boss design sheet sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case91/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/lu-bu-boss-design-sheet",
+      "image": "/prompt-library/images/076-lu-bu-boss-design-sheet.jpg",
+      "imageBytes": 226765
+    },
+    {
+      "id": "subway-candid-phone-snapshot",
+      "title": "Subway Candid Phone Snapshot",
+      "sourceTitle": "Subway Candid Phone Snapshot",
+      "category": "Community Showcase",
+      "difficulty": "Beginner",
+      "duration": "Static",
+      "tags": [
+        "candid photography",
+        "street",
+        "urban"
+      ],
+      "summary": "A candid subway snapshot of a beautiful woman looking at her phone, captured in a discreet photography style.",
+      "prompt": "A beautiful woman on the subway looking down at her phone, candid street photography style. Natural subway lighting with fluorescent overhead lights, slight motion blur from the moving train, realistic commuter atmosphere, casual everyday clothing, natural skin texture, shot from a distance as if captured discreetly, shallow depth of field with blurred other passengers and subway interior in the background. The mood should feel authentic, urban, and naturally beautiful without any posed elements.",
+      "whyItWorks": [
+        "Candid subway photography has a distinctive visual language the model can replicate.",
+        "Fluorescent subway lighting creates a specific, recognizable color cast.",
+        "The \"captured discreetly\" framing guides composition toward a natural, unposed feel."
+      ],
+      "variables": [
+        "subject description",
+        "transit type",
+        "lighting",
+        "camera distance"
+      ],
+      "tips": [
+        "Add \"35mm film grain\" for a more editorial, artistic feel.",
+        "Specify the subway system (Tokyo Metro, NYC Subway) for location-specific aesthetics."
+      ],
+      "mediaAlt": "GPT Image 2 subway candid phone snapshot sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case96/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/subway-candid-phone-snapshot",
+      "image": "/prompt-library/images/077-subway-candid-phone-snapshot.jpg",
+      "imageBytes": 172120
+    },
+    {
+      "id": "china-aerospace-commemorative-stamp",
+      "title": "China Aerospace Commemorative Stamp Sheet",
+      "sourceTitle": "China Aerospace Commemorative Stamp Sheet",
+      "category": "Community Showcase",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "stamp design",
+        "aerospace",
+        "Chinese design"
+      ],
+      "summary": "A Chinese aerospace commemorative stamp sheet with rocket launch scene and gold foil border craftsmanship.",
+      "prompt": "Chinese aerospace commemorative stamp miniature sheet, featuring a rocket launch scene with detailed spacecraft, launch pad, and exhaust plume. Gold foil border craftsmanship with embossed edges, stamp perforations around individual stamp designs, traditional Chinese postal markings, denomination values, and commemorative text. The stamps should feature different aspects of the space program 鈥?satellite deployment, space station, lunar rover, and astronaut. Professional philatelic design with rich detail, metallic gold accents, and the official, prestigious quality of real commemorative stamp collections.",
+      "whyItWorks": [
+        "Stamp design requires precise, detailed miniature artwork 鈥?a good test of model capability.",
+        "Gold foil and embossed effects add luxury material quality to the flat design.",
+        "Multiple stamp designs within a sheet create a rich, collectible visual format."
+      ],
+      "variables": [
+        "theme",
+        "stamp subjects",
+        "border style",
+        "denomination values"
+      ],
+      "tips": [
+        "Reduce to a single stamp if the model struggles with multiple detailed miniatures.",
+        "Add \"vintage aged paper\" for a more collectible, historical feel."
+      ],
+      "mediaAlt": "GPT Image 2 China aerospace commemorative stamp sheet sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case97/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/china-aerospace-commemorative-stamp",
+      "image": "/prompt-library/images/078-china-aerospace-commemorative-stamp.jpg",
+      "imageBytes": 292451
+    },
+    {
+      "id": "tang-dynasty-lantern-festival-panorama",
+      "title": "Tang Dynasty Lantern Festival Panorama",
+      "sourceTitle": "Tang Dynasty Lantern Festival Panorama",
+      "category": "Community Showcase",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "illustration",
+        "Chinese history",
+        "panorama"
+      ],
+      "summary": "A panoramic scroll painting of Tang Dynasty Chang'an illuminated by thousands of lanterns during the Lantern Festival.",
+      "prompt": "Tang Dynasty Chang'an city Lantern Festival panoramic scene, with ten thousand flower lanterns illuminating the night sky. Create a detailed long scroll painting in the traditional Chinese gongbi (meticulous) heavy-color style, depicting the bustling festival with crowds of people in Tang Dynasty clothing, street vendors, performers, palace buildings, gates, and bridges. The lanterns should come in various designs 鈥?lotus, dragon, phoenix, and geometric patterns 鈥?creating a warm, festive glow against the night sky. Include architectural details of Tang Dynasty buildings, horse-drawn carriages, and the grand scale of the ancient capital's celebration.",
+      "whyItWorks": [
+        "The scroll painting format encourages a wide, detailed panoramic composition.",
+        "Gongbi style provides a specific, detailed Chinese art technique reference.",
+        "Tang Dynasty Chang'an is richly documented, giving the model strong historical references."
+      ],
+      "variables": [
+        "historical period",
+        "festival type",
+        "painting style",
+        "scene focus"
+      ],
+      "tips": [
+        "Specify 16:9 or wider aspect ratio for better panoramic scroll formatting.",
+        "Add \"Qingming Riverside Scene style\" for a more specific art historical reference."
+      ],
+      "mediaAlt": "GPT Image 2 Tang Dynasty lantern festival panorama sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case100/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/tang-dynasty-lantern-festival-panorama",
+      "image": "/prompt-library/images/079-tang-dynasty-lantern-festival-panorama.jpg",
+      "imageBytes": 273220
+    },
+    {
+      "id": "yang-guifei-realistic-portrait",
+      "title": "Yang Guifei Historical Realistic Portrait",
+      "sourceTitle": "Yang Guifei Historical Realistic Portrait",
+      "category": "Community Showcase",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "portrait",
+        "Chinese history",
+        "photorealistic"
+      ],
+      "summary": "A photorealistic portrait of Yang Guifei based on historical descriptions, rendered with iPhone camera quality.",
+      "prompt": "Based on authentic historical descriptions of Yang Yuhuan (Yang Guifei), generate a realistic photograph of the Tang Dynasty imperial consort. Render with iPhone 15 Pro camera quality. Capture her historically described features 鈥?a fuller, rounded figure considered the beauty ideal of the Tang Dynasty, elegant features, warm expression, elaborate hair ornaments and jewelry, luxurious Tang Dynasty court garments with flowing silk layers, and the refined grace that made her one of the Four Great Beauties of ancient China.",
+      "whyItWorks": [
+        "Historical beauty standards (Tang Dynasty ideal) provide a unique visual direction.",
+        "iPhone camera quality reference ensures photorealistic output.",
+        "Detailed costume and jewelry descriptions add rich visual detail."
+      ],
+      "variables": [
+        "historical figure",
+        "era-specific fashion",
+        "camera quality",
+        "setting"
+      ],
+      "tips": [
+        "Try other historical beauties (Wang Zhaojun, Xi Shi) for a complete Four Beauties series.",
+        "Add \"Tang Dynasty palace garden background\" for contextual setting."
+      ],
+      "mediaAlt": "GPT Image 2 Yang Guifei historical realistic portrait sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case101/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/yang-guifei-realistic-portrait",
+      "image": "/prompt-library/images/080-yang-guifei-realistic-portrait.jpg",
+      "imageBytes": 158962
+    },
+    {
+      "id": "surreal-japanese-futuristic-city",
+      "title": "Surreal Japanese Futuristic City Illustration",
+      "sourceTitle": "Surreal Japanese Futuristic City Illustration",
+      "category": "Community Showcase",
+      "difficulty": "Expert",
+      "duration": "Static",
+      "tags": [
+        "illustration",
+        "cyberpunk",
+        "surreal"
+      ],
+      "summary": "A hyper-detailed surreal illustration of a Japanese futuristic city teeming with life across every floor and alleyway.",
+      "prompt": "Referencing a specific perspective and style, create a more refined ultra-HD illustration depicting a surrealist Japanese futuristic city with visible tiny details, including traditional cultural parade performers on the streets, gangsters in back alleys, dancing women in entertainment districts, exhausted office workers, students studying in apartment windows, arguing couples, gaming otaku, and many more character vignettes to discover. The illustration satirizes the boredom within real-world crowding, loneliness beneath urban prosperity, and meaninglessness of life while maintaining a strangely pathological beauty. The image must have extremely high aesthetic value 鈥?content density should not compromise beauty and harmony. 9:16 aspect ratio.",
+      "whyItWorks": [
+        "Dense, discoverable detail encourages viewers to explore the image like a visual puzzle.",
+        "The satirical theme gives each character vignette narrative purpose.",
+        "Balancing density with beauty prevents the image from becoming mere visual noise."
+      ],
+      "variables": [
+        "city culture",
+        "character vignettes",
+        "architectural style",
+        "mood"
+      ],
+      "tips": [
+        "Request specific floors or zones to be themed for better organization.",
+        "For print, ensure \"8K resolution\" is specified for legibility of tiny details."
+      ],
+      "mediaAlt": "GPT Image 2 surreal Japanese futuristic city illustration sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case102/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/surreal-japanese-futuristic-city",
+      "image": "/prompt-library/images/081-surreal-japanese-futuristic-city.jpg",
+      "imageBytes": 205878
+    },
+    {
+      "id": "2d-anime-character-real-world-grid",
+      "title": "2D Anime Character Real-World Grid",
+      "sourceTitle": "2D Anime Character Real-World Grid",
+      "category": "Community Showcase",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "anime",
+        "grid layout",
+        "mixed media"
+      ],
+      "summary": "A grid of scenes showing a 2D cel animation character doing various activities in the real world.",
+      "prompt": "Using the reference 2D cel anime character, create a grid-divided image showing the character doing various things in the real world. Each grid cell should depict the character in a different realistic environment 鈥?shopping at a store, waiting at a crosswalk, sitting in a cafe, riding public transit, taking photos at a landmark, etc. Maintain the character's flat 2D cel animation style while the environments are photorealistic, creating an interesting contrast between cartoon character and real-world setting. The grid should show 6-9 different scenes with consistent character design across all panels.",
+      "whyItWorks": [
+        "The contrast between 2D animation and photorealistic backgrounds is visually striking.",
+        "Grid format showcases versatility while maintaining character consistency.",
+        "Everyday activities in real settings create relatable, charming scenarios."
+      ],
+      "variables": [
+        "character style",
+        "number of grid cells",
+        "activity types",
+        "real-world settings"
+      ],
+      "tips": [
+        "Provide a character reference image for better consistency across grid cells.",
+        "Reduce to a 2x2 grid if the model struggles with maintaining style across many panels."
+      ],
+      "mediaAlt": "GPT Image 2 2D anime character real-world grid sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case114/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/2d-anime-character-real-world-grid",
+      "image": "/prompt-library/images/082-2d-anime-character-real-world-grid.jpg",
+      "imageBytes": 242297
+    },
+    {
+      "id": "poster-to-trailer-concept",
+      "title": "Poster-to-Trailer Concept",
+      "sourceTitle": "Poster-to-Trailer Concept",
+      "category": "Community Showcase",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "concept art",
+        "cinematic",
+        "creative"
+      ],
+      "summary": "A creative prompt that asks AI to imagine and visualize a movie trailer from a single poster image.",
+      "prompt": "Look at this poster, imagine it yourself, and create a trailer-style visual for it. Extrapolate the world, characters, and narrative from the poster's visual cues, then compose a cinematic key frame that could serve as a movie trailer screenshot 鈥?complete with dramatic lighting, action or emotional peak moment, widescreen composition, and the epic scale that trailer moments demand. Include subtle film grain and anamorphic lens effects.",
+      "whyItWorks": [
+        "Asking AI to \"imagine\" and extrapolate encourages creative interpretation beyond the source.",
+        "Trailer key frames have a specific visual grammar (peak moment, dramatic lighting) the model knows.",
+        "Film grain and anamorphic effects add cinematic authenticity to the output."
+      ],
+      "variables": [
+        "source poster",
+        "genre",
+        "trailer moment type",
+        "cinematic effects"
+      ],
+      "tips": [
+        "Provide the poster as a reference image for best results.",
+        "Specify the genre (horror, action, romance) to guide the trailer moment selection."
+      ],
+      "mediaAlt": "GPT Image 2 poster-to-trailer concept sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case115/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/poster-to-trailer-concept",
+      "image": "/prompt-library/images/083-poster-to-trailer-concept.jpg",
+      "imageBytes": 364104
+    },
+    {
+      "id": "rubber-duck-boy-movie-poster",
+      "title": "Rubber Duck Boy Live-Action Movie Poster",
+      "sourceTitle": "Rubber Duck Boy Live-Action Movie Poster",
+      "category": "Community Showcase",
+      "difficulty": "Advanced",
+      "duration": "Static",
+      "tags": [
+        "movie poster",
+        "live action",
+        "creative"
+      ],
+      "summary": "A live-action movie poster for a cute rubber duck character's grand adventure to Japan.",
+      "prompt": "A cute rubber duck boy character named \"RUHiA\" embarks on a grand adventure heading to Japan and meets a Japanese woman named \"Mirai.\" Create this as a live-action movie poster with cinematic quality. The rubber duck character should be rendered as a tangible, real-world rubber duck toy but with expressive, character-like qualities. The human character should be photorealistic. Include movie poster elements: title treatment, billing block, dramatic sky background, adventure journey imagery, and the emotional meeting moment between the small rubber duck hero and the human character. The poster should convey warmth, adventure, and cross-cultural friendship.",
+      "whyItWorks": [
+        "Mixing a toy character with live-action creates a charming, Paddington-like aesthetic.",
+        "Adventure narrative provides a clear emotional arc for poster composition.",
+        "Movie poster format with billing block adds professional, authentic finishing."
+      ],
+      "variables": [
+        "character name",
+        "destination",
+        "human character",
+        "adventure theme"
+      ],
+      "tips": [
+        "The rubber duck character works best as a practical/physical object rather than fully CG.",
+        "Add \"Spielberg-style adventure lighting\" for a more classic adventure film feel."
+      ],
+      "mediaAlt": "GPT Image 2 rubber duck boy movie poster sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case116/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/rubber-duck-boy-movie-poster",
+      "image": "/prompt-library/images/084-rubber-duck-boy-movie-poster.jpg",
+      "imageBytes": 293962
+    },
+    {
+      "id": "tomato-ecommerce-product-image-set",
+      "title": "Tomato E-Commerce Product Image Set",
+      "sourceTitle": "Tomato E-Commerce Product Image Set",
+      "category": "Community Showcase",
+      "difficulty": "Intermediate",
+      "duration": "Static",
+      "tags": [
+        "e-commerce",
+        "product photography",
+        "food"
+      ],
+      "summary": "A complete set of e-commerce product introduction images for tomatoes.",
+      "prompt": "Generate a complete set of e-commerce product introduction images for tomatoes. Include: hero product shot with dramatic lighting, nutritional information infographic, size comparison with common objects, cross-section detail showing freshness, lifestyle/recipe usage scenarios, packaging mockup, farm-to-table story imagery, and customer review highlight cards. Each image should follow e-commerce best practices with clean white or styled backgrounds, professional food photography quality, and compelling visual storytelling that drives purchase decisions.",
+      "whyItWorks": [
+        "A complete image set prompt tests the model's ability to think in terms of marketing systems.",
+        "E-commerce product photography has well-established conventions the model can follow.",
+        "Multiple image types in one prompt encourage diverse, comprehensive output."
+      ],
+      "variables": [
+        "product type",
+        "image set count",
+        "background style",
+        "brand colors"
+      ],
+      "tips": [
+        "Generate each image type separately for higher quality individual results.",
+        "Add \"Amazon listing optimized\" or \"Shopify product page\" for platform-specific formatting."
+      ],
+      "mediaAlt": "GPT Image 2 tomato e-commerce product image set sample",
+      "mediaUrl": "https://cdn.evolink.ai/case_case117/output.jpg",
+      "sourceUrl": "https://evolink.ai/zh/gpt-image-2-prompts/tomato-ecommerce-product-image-set",
+      "image": "/prompt-library/images/085-tomato-ecommerce-product-image-set.jpg",
+      "imageBytes": 36815
+    }
+  ]
+}
