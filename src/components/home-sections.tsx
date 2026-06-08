@@ -321,7 +321,7 @@ const WORK_CARDS = [
     category: 'AI+B端作品',
     title: '企业微信AI会话存档',
     desc: '围绕企业微信会话存档场景的 AI+B 端产品设计作品，呈现从业务理解、信息架构到界面落地的完整内容。',
-    cover: `${BASE}/assets/home-beyond-design.webp`,
+    cover: '/images/wecom-ai-session-cover.png',
     tags: ['AI会话存档', 'B端产品', '企业微信'],
   },
   {
