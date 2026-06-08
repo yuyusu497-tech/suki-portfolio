@@ -53,13 +53,13 @@ export default function Home() {
       {activeSection === '#hero' ? <HeroSection /> : null}
 
       {activeSection === '#features' ? (
-        <section id="features" className="relative min-h-screen px-6 pt-8 pb-32 md:pt-10">
+        <section id="features" className="relative min-h-screen px-3 pb-24 pt-3 sm:px-6 sm:pb-32 md:pt-10">
           <DesignerWords />
         </section>
       ) : null}
 
       {activeSection === '#portfolio' ? (
-        <section className="min-h-screen bg-black pt-8 md:pt-10">
+        <section className="min-h-screen bg-black pt-3 sm:pt-8 md:pt-10">
           <CreativeWorkGrid />
         </section>
       ) : null}

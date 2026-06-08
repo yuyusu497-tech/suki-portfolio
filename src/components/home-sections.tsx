@@ -123,36 +123,36 @@ export function DesignerWords() {
   ]
 
   return (
-    <div className="relative mx-auto max-w-[1440px] px-0 pb-40 md:pb-48">
-      <div className="pointer-events-none absolute inset-x-10 top-0 -z-10 h-[720px] rounded-full bg-[#AE27DE]/18 blur-[140px]" />
+    <div className="relative mx-auto max-w-[1440px] px-0 pb-28 md:pb-48">
+      <div className="pointer-events-none absolute inset-x-4 top-0 -z-10 h-[520px] rounded-full bg-[#AE27DE]/16 blur-[100px] sm:inset-x-10 sm:h-[720px] sm:blur-[140px]" />
 
-      <div className="relative overflow-hidden rounded-[34px] border border-white/16 bg-[linear-gradient(145deg,rgba(45,25,58,0.92),rgba(18,8,31,0.96))] text-[#F2F0E8] shadow-[0_30px_100px_rgba(0,0,0,0.36),inset_0_1px_0_rgba(255,255,255,0.12)]">
+      <div className="relative overflow-hidden rounded-[24px] border border-white/16 bg-[linear-gradient(145deg,rgba(45,25,58,0.92),rgba(18,8,31,0.96))] text-[#F2F0E8] shadow-[0_24px_72px_rgba(0,0,0,0.34),inset_0_1px_0_rgba(255,255,255,0.12)] sm:rounded-[34px] sm:shadow-[0_30px_100px_rgba(0,0,0,0.36),inset_0_1px_0_rgba(255,255,255,0.12)]">
         <a
           href="#hero"
-          className="absolute left-7 top-7 z-10 inline-flex h-11 items-center gap-2 rounded-full border border-white/12 bg-black/24 px-5 text-sm font-semibold text-white/68 backdrop-blur-md transition-all duration-300 hover:border-[#AE27DE]/42 hover:bg-[#AE27DE]/16 hover:text-white md:left-12 lg:left-16"
+          className="absolute left-5 top-5 z-10 inline-flex h-10 items-center gap-2 rounded-full border border-white/12 bg-black/24 px-4 text-xs font-semibold text-white/68 backdrop-blur-md transition-all duration-300 hover:border-[#AE27DE]/42 hover:bg-[#AE27DE]/16 hover:text-white sm:left-7 sm:top-7 sm:h-11 sm:px-5 sm:text-sm md:left-12 lg:left-16"
         >
           <ArrowLeft className="size-4" strokeWidth={1.8} />
           返回
         </a>
 
-        <div className="grid gap-10 px-7 pb-12 pt-24 md:px-12 lg:grid-cols-[1.08fr_0.92fr] lg:px-16 lg:pb-20 lg:pt-24">
+        <div className="grid gap-7 px-5 pb-9 pt-20 sm:gap-10 sm:px-7 sm:pb-12 sm:pt-24 md:px-12 lg:grid-cols-[1.08fr_0.92fr] lg:px-16 lg:pb-20 lg:pt-24">
           <div>
-            <p className="inline-flex items-center gap-3 text-sm font-semibold text-white/62">
-              <span className="h-2 w-2 rounded-full bg-[#AE27DE] shadow-[0_0_22px_rgba(174,39,222,0.82)]" />
+            <p className="inline-flex items-center gap-2 text-xs font-semibold text-white/62 sm:gap-3 sm:text-sm">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#AE27DE] shadow-[0_0_18px_rgba(174,39,222,0.78)] sm:h-2 sm:w-2 sm:shadow-[0_0_22px_rgba(174,39,222,0.82)]" />
               Senior Visual Designer · AI Design Workflow
             </p>
-            <p className="mt-12 max-w-[760px] text-justify text-xl leading-[1.76] text-white/78">
+            <p className="mt-7 max-w-[760px] text-justify text-base leading-[1.72] text-white/76 sm:mt-12 sm:text-xl sm:leading-[1.76] sm:text-white/78">
               UI 设计是职业的起点，8 年经验覆盖电商、金融、SaaS、城市服务等行业，担任产品与界面设计。近年积极拥抱 AI 技术，以「设计思维 × 算法能力」推动智能系统开发，成功上线亚马逊生图平台、AI 提示词库站、HTML 生视频网站及评论区数据分析平台。在设计经验不断积累的同时，也具备将创意概念通过 AI 工具落地的能力，实现设计与技术的跨界融合。
             </p>
-            <div className="mt-12 max-w-[640px] rounded-[34px] border border-white/22 bg-white/[0.025] px-8 py-8 text-[clamp(1.1rem,1.55vw,1.75rem)] font-medium leading-[1.7] text-white/64 md:px-10 md:py-9">
+            <div className="mt-8 max-w-[640px] rounded-[22px] border border-white/18 bg-white/[0.025] px-5 py-5 text-sm font-medium leading-[1.8] text-white/64 sm:mt-12 sm:rounded-[34px] sm:px-8 sm:py-8 sm:text-[clamp(1.1rem,1.55vw,1.75rem)] sm:leading-[1.7] md:px-10 md:py-9">
               <p>Phone / WeChat：18620076095</p>
-              <p className="mt-5">Email：540815945@qq.com</p>
-              <p className="mt-5">北京理工大学珠海学院·艺术与设计学院</p>
+              <p className="mt-3 sm:mt-5">Email：540815945@qq.com</p>
+              <p className="mt-3 sm:mt-5">北京理工大学珠海学院·艺术与设计学院</p>
             </div>
           </div>
 
           <aside className="grid content-stretch gap-7 lg:h-full">
-            <figure className="relative m-0 min-h-[420px] overflow-hidden rounded-[28px] border border-white/18 bg-[#18091F] lg:h-full lg:min-h-[560px]">
+            <figure className="relative m-0 min-h-[300px] overflow-hidden rounded-[22px] border border-white/18 bg-[#18091F] sm:min-h-[420px] sm:rounded-[28px] lg:h-full lg:min-h-[560px]">
               <img
                 src="/about-suki-portrait-3.png"
                 alt="胡钰素 Suki 的视觉形象照"
@@ -161,40 +161,40 @@ export function DesignerWords() {
                 draggable={false}
               />
               <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_34%,rgba(10,5,18,0.16)_68%,rgba(7,3,13,0.42)),radial-gradient(circle_at_50%_28%,transparent_28%,rgba(8,4,15,0.28)_82%)]" />
-              <div className="absolute inset-6 rounded-[22px] border border-white/16 bg-[linear-gradient(130deg,transparent_0_42%,rgba(255,255,255,0.08)_42%_43%,transparent_43%),repeating-linear-gradient(90deg,transparent_0_26px,rgba(255,255,255,0.045)_26px_27px)] mix-blend-screen" />
+              <div className="absolute inset-4 rounded-[18px] border border-white/16 bg-[linear-gradient(130deg,transparent_0_42%,rgba(255,255,255,0.08)_42%_43%,transparent_43%),repeating-linear-gradient(90deg,transparent_0_26px,rgba(255,255,255,0.045)_26px_27px)] mix-blend-screen sm:inset-6 sm:rounded-[22px]" />
             </figure>
           </aside>
         </div>
 
-        <section className="px-7 py-14 md:px-12 lg:px-16 lg:py-20">
+        <section className="px-5 py-10 sm:px-7 sm:py-14 md:px-12 lg:px-16 lg:py-20">
           <div className="grid gap-7">
-            <h3 className="max-w-none text-[clamp(1.75rem,3vw,2.625rem)] font-extrabold leading-tight tracking-[-0.045em] lg:whitespace-nowrap">专业能力和创新思维，在团队中贡献独特价值</h3>
+            <h3 className="max-w-none text-[clamp(1.55rem,7.2vw,2.625rem)] font-extrabold leading-[1.18] tracking-[-0.04em] lg:whitespace-nowrap">专业能力和创新思维，在团队中贡献独特价值</h3>
           </div>
 
-          <div className="mt-10 grid gap-5 lg:grid-cols-4">
+          <div className="mt-7 grid gap-4 sm:mt-10 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
             {values.map(([number, title, desc]) => (
-              <article key={number} className="min-h-[230px] rounded-[22px] border border-white/12 bg-white/[0.04] p-7">
-                <p className="text-xl font-extrabold text-[#AE27DE]">{number}</p>
-                <h4 className="mt-6 text-2xl font-semibold tracking-[-0.04em]">{title}</h4>
+              <article key={number} className="min-h-0 rounded-[18px] border border-white/12 bg-white/[0.04] p-5 sm:min-h-[230px] sm:rounded-[22px] sm:p-7">
+                <p className="text-lg font-extrabold text-[#AE27DE] sm:text-xl">{number}</p>
+                <h4 className="mt-4 text-xl font-semibold tracking-[-0.04em] sm:mt-6 sm:text-2xl">{title}</h4>
                 <p className="mt-4 text-sm leading-relaxed text-white/62 md:text-base">{desc}</p>
               </article>
             ))}
           </div>
         </section>
 
-        <section className="border-t border-white/12 px-7 py-14 md:px-12 lg:px-16 lg:py-20">
-          <div className="grid gap-7 lg:grid-cols-[0.34fr_1fr] lg:gap-16">
-            <h3 className="text-[clamp(1.75rem,3vw,2.625rem)] font-extrabold leading-tight tracking-[-0.045em]">专业工具与能力</h3>
-            <p className="max-w-[760px] text-base leading-relaxed text-white/62 md:text-lg lg:translate-y-1">
+        <section className="border-t border-white/12 px-5 py-10 sm:px-7 sm:py-14 md:px-12 lg:px-16 lg:py-20">
+          <div className="grid gap-4 sm:gap-7 lg:grid-cols-[0.34fr_1fr] lg:gap-16">
+            <h3 className="text-[clamp(1.55rem,7.2vw,2.625rem)] font-extrabold leading-tight tracking-[-0.045em]">专业工具与能力</h3>
+            <p className="max-w-[760px] text-sm leading-relaxed text-white/62 sm:text-base md:text-lg lg:translate-y-1">
               工具是方法的延伸，而不是简历里的装饰。
             </p>
           </div>
-          <div className="mt-10 flex flex-wrap gap-3">
+          <div className="mt-7 flex flex-wrap gap-2.5 sm:mt-10 sm:gap-3">
             {tools.map((tool, index) => (
               <span
                 key={tool}
                 className={[
-                  'rounded-full border px-4 py-3 text-sm font-semibold',
+                  'rounded-full border px-3.5 py-2.5 text-xs font-semibold sm:px-4 sm:py-3 sm:text-sm',
                   index < 2
                     ? 'border-[#AE27DE]/48 bg-[#AE27DE]/18 text-white'
                     : 'border-white/12 bg-white/[0.04] text-white/72',
@@ -206,19 +206,19 @@ export function DesignerWords() {
           </div>
         </section>
 
-        <section className="border-t border-white/12 px-7 py-14 md:px-12 lg:px-16 lg:py-20">
-          <div className="grid gap-7 lg:grid-cols-[0.34fr_1fr] lg:gap-16">
-            <h3 className="text-[clamp(1.75rem,3vw,2.625rem)] font-extrabold leading-tight tracking-[-0.045em]">精选项目</h3>
-            <p className="max-w-[760px] text-base leading-relaxed text-white/62 md:text-lg">
+        <section className="border-t border-white/12 px-5 py-10 sm:px-7 sm:py-14 md:px-12 lg:px-16 lg:py-20">
+          <div className="grid gap-4 sm:gap-7 lg:grid-cols-[0.34fr_1fr] lg:gap-16">
+            <h3 className="text-[clamp(1.55rem,7.2vw,2.625rem)] font-extrabold leading-tight tracking-[-0.045em]">精选项目</h3>
+            <p className="max-w-[760px] text-sm leading-relaxed text-white/62 sm:text-base md:text-lg">
               从0到1主导项目，让业务真实落地。
             </p>
           </div>
-          <div className="mt-10 grid gap-5 lg:grid-cols-2">
+          <div className="mt-7 grid gap-4 sm:mt-10 sm:gap-5 lg:grid-cols-2">
             {projects.map((project) => (
-              <article key={project.title} className="flex min-h-[410px] flex-col justify-between rounded-[24px] border border-white/12 bg-[linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0.025))] p-7">
+              <article key={project.title} className="flex min-h-0 flex-col justify-between rounded-[20px] border border-white/12 bg-[linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0.025))] p-5 sm:min-h-[410px] sm:rounded-[24px] sm:p-7">
                 <div>
                   <p className="text-sm font-semibold text-white/46">{project.meta}</p>
-                  <h4 className="mt-6 text-2xl font-semibold tracking-[-0.04em]">{project.title}</h4>
+                  <h4 className="mt-4 text-xl font-semibold tracking-[-0.04em] sm:mt-6 sm:text-2xl">{project.title}</h4>
                   <p className="mt-4 text-sm leading-relaxed text-white/62 md:text-base">{project.desc}</p>
                 </div>
                 <div className="mt-7 border-t border-white/12 pt-5">
@@ -233,16 +233,16 @@ export function DesignerWords() {
           </div>
         </section>
 
-        <section className="border-t border-white/12 px-7 py-14 md:px-12 lg:px-16 lg:py-20">
+        <section className="border-t border-white/12 px-5 py-10 sm:px-7 sm:py-14 md:px-12 lg:px-16 lg:py-20">
           <div className="grid gap-7 lg:grid-cols-[0.34fr_1fr] lg:gap-16">
-            <h3 className="text-[clamp(1.75rem,3vw,2.625rem)] font-extrabold leading-tight tracking-[-0.045em]">工作经历</h3>
+            <h3 className="text-[clamp(1.55rem,7.2vw,2.625rem)] font-extrabold leading-tight tracking-[-0.045em]">工作经历</h3>
           </div>
-          <div className="mt-10">
+          <div className="mt-7 sm:mt-10">
             {roles.map(([date, company, title, desc], index) => (
-              <article key={`${date}-${company}-${index}`} className="grid gap-4 border-t border-white/12 py-7 first:border-t-0 first:pt-0 lg:grid-cols-[220px_1fr] lg:gap-8">
+              <article key={`${date}-${company}-${index}`} className="grid gap-3 border-t border-white/12 py-6 first:border-t-0 first:pt-0 sm:gap-4 sm:py-7 lg:grid-cols-[220px_1fr] lg:gap-8">
                 <p className="text-sm font-extrabold text-[#AE27DE] md:text-base">{date}</p>
                 <div>
-                  <h4 className="text-2xl font-semibold tracking-[-0.04em]">{company}</h4>
+                  <h4 className="text-xl font-semibold tracking-[-0.04em] sm:text-2xl">{company}</h4>
                   <p className="mt-1 text-sm text-white/52">{title}</p>
                   {desc.length > 0 && (
                     <ul className="mt-3 max-w-[900px] list-disc space-y-2 pl-5 text-sm leading-relaxed text-white/62 md:text-base">
@@ -257,15 +257,15 @@ export function DesignerWords() {
           </div>
         </section>
 
-        <section className="grid items-end gap-12 border-t border-white/12 px-7 py-20 md:px-12 lg:grid-cols-[1fr_0.52fr] lg:px-16 lg:py-28">
+        <section className="grid items-end gap-7 border-t border-white/12 px-5 py-12 sm:gap-12 sm:px-7 sm:py-20 md:px-12 lg:grid-cols-[1fr_0.52fr] lg:px-16 lg:py-28">
           <div className="max-w-[820px]">
-            <p className="mb-8 text-sm font-semibold text-[#AE27DE]">Next Collaboration</p>
-            <h3 className="text-[clamp(1.75rem,3vw,2.75rem)] font-medium leading-[1.42] tracking-[-0.02em] text-white/88">
+            <p className="mb-4 text-xs font-semibold text-[#AE27DE] sm:mb-8 sm:text-sm">Next Collaboration</p>
+            <h3 className="text-[clamp(1.55rem,7vw,2.75rem)] font-medium leading-[1.32] tracking-[-0.02em] text-white/88 sm:leading-[1.42]">
               期待为公司团队赋能
             </h3>
           </div>
-          <aside className="rounded-[24px] border border-white/18 bg-white/[0.045] p-7 text-sm leading-relaxed text-white/62">
-            <p className="text-lg font-semibold text-white">胡钰素 Suki Hu</p>
+          <aside className="rounded-[20px] border border-white/18 bg-white/[0.045] p-5 text-sm leading-relaxed text-white/62 sm:rounded-[24px] sm:p-7">
+            <p className="text-base font-semibold text-white sm:text-lg">胡钰素 Suki Hu</p>
             <p className="mt-4">Phone / WeChat：18620076095</p>
             <p>Email：540815945@qq.com</p>
             <p className="mt-4">高级 UI 设计师证书 · 工业和信息化部</p>
@@ -370,13 +370,13 @@ export function CreativeWorkGrid() {
   }
 
   return (
-    <div id="portfolio" className="relative mx-auto max-w-[1680px] px-6 pt-3 pb-32 md:pt-4">
-      <div className="pointer-events-none absolute left-1/2 top-0 -z-10 h-[520px] w-[820px] -translate-x-1/2 rounded-full bg-[#AE27DE]/18 blur-[120px]" />
+    <div id="portfolio" className="relative mx-auto max-w-[1680px] px-4 pb-28 pt-2 sm:px-6 sm:pb-32 sm:pt-3 md:pt-4">
+      <div className="pointer-events-none absolute left-1/2 top-0 -z-10 h-[420px] w-[620px] -translate-x-1/2 rounded-full bg-[#AE27DE]/16 blur-[100px] sm:h-[520px] sm:w-[820px] sm:bg-[#AE27DE]/18 sm:blur-[120px]" />
 
-      <div className="flex flex-wrap gap-3">
+      <div className="-mx-1 flex snap-x gap-2 overflow-x-auto px-1 pb-2 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:gap-3 sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden">
         <a
           href="#hero"
-          className="inline-flex h-14 items-center gap-2 rounded-full border border-white/12 bg-white/[0.025] px-7 text-base text-white/58 transition-all duration-300 hover:border-[#AE27DE]/42 hover:text-white/86 md:h-16 md:px-8 md:text-lg"
+          className="inline-flex h-11 shrink-0 snap-start items-center gap-2 rounded-full border border-white/12 bg-white/[0.025] px-5 text-sm text-white/58 transition-all duration-300 hover:border-[#AE27DE]/42 hover:text-white/86 sm:h-14 sm:px-7 sm:text-base md:h-16 md:px-8 md:text-lg"
         >
           <ArrowLeft className="size-4 md:size-5" strokeWidth={1.8} />
           返回
@@ -388,7 +388,7 @@ export function CreativeWorkGrid() {
             aria-pressed={activeFilter === filter}
             onClick={() => selectFilter(filter)}
             className={[
-              'h-14 rounded-full border px-7 text-base transition-all duration-300 md:h-16 md:px-8 md:text-lg',
+              'h-11 shrink-0 snap-start rounded-full border px-5 text-sm transition-all duration-300 sm:h-14 sm:px-7 sm:text-base md:h-16 md:px-8 md:text-lg',
               activeFilter === filter
                 ? 'border-[#AE27DE]/70 bg-[#AE27DE]/14 text-[#C767FF] shadow-[0_0_34px_rgba(174,39,222,0.25)]'
                 : 'border-white/12 bg-white/[0.025] text-white/48 hover:border-[#AE27DE]/42 hover:text-white/78',
@@ -399,25 +399,25 @@ export function CreativeWorkGrid() {
         ))}
       </div>
 
-      <div id="features-grid" className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-3">
+      <div id="features-grid" className="mt-7 grid grid-cols-1 gap-5 sm:mt-16 sm:gap-8 lg:grid-cols-3">
         {visibleCards.map((card) => (
           <a
             key={card.href}
             href={card.href}
-            className="group relative flex min-h-[640px] flex-col overflow-hidden rounded-[28px] border border-white/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.055),rgba(174,39,222,0.07)_52%,rgba(4,3,8,0.82))] p-2 shadow-[0_24px_80px_rgba(0,0,0,0.28),inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-md transition-all duration-500 hover:-translate-y-2 hover:border-[#AE27DE]/46 hover:shadow-[0_34px_100px_rgba(174,39,222,0.18)]"
+            className="group relative flex min-h-[500px] flex-col overflow-hidden rounded-[22px] border border-white/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.055),rgba(174,39,222,0.07)_52%,rgba(4,3,8,0.82))] p-1.5 shadow-[0_20px_60px_rgba(0,0,0,0.26),inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-md transition-all duration-500 hover:-translate-y-1 hover:border-[#AE27DE]/46 hover:shadow-[0_29px_90px_rgba(174,39,222,0.09)] sm:min-h-[640px] sm:rounded-[28px] sm:p-2 sm:shadow-[0_24px_80px_rgba(0,0,0,0.28),inset_0_1px_0_rgba(255,255,255,0.12)]"
           >
-            <div className="relative overflow-hidden rounded-[22px]" style={{ aspectRatio: '16/10' }}>
+            <div className="relative overflow-hidden rounded-[18px] sm:rounded-[22px]" style={{ aspectRatio: '16/10' }}>
               <img
                 src={card.cover}
                 alt={`${card.title} 封面`}
-                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.045]"
+                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.022]"
                 loading="lazy"
                 draggable={false}
               />
               <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_46%,rgba(5,3,10,0.16))]" />
             </div>
 
-            <div className="flex flex-1 flex-col px-8 pb-8 pt-12">
+            <div className="flex flex-1 flex-col px-5 pb-6 pt-7 sm:px-8 sm:pb-8 sm:pt-12">
               <span
                 role="button"
                 tabIndex={0}
@@ -431,29 +431,29 @@ export function CreativeWorkGrid() {
                     selectFilter(card.category)
                   }
                 }}
-                className="inline-flex self-start rounded-full border border-[#AE27DE]/44 bg-[#AE27DE]/12 px-5 py-2 text-sm text-[#C767FF] transition-colors hover:border-[#AE27DE]/70 hover:bg-[#AE27DE]/18"
+                className="inline-flex self-start rounded-full border border-[#AE27DE]/44 bg-[#AE27DE]/12 px-4 py-1.5 text-xs text-[#C767FF] transition-colors hover:border-[#AE27DE]/70 hover:bg-[#AE27DE]/18 sm:px-5 sm:py-2 sm:text-sm"
               >
                 {card.category}
               </span>
 
-              <h3 className="mt-8 text-[clamp(1.75rem,2.3vw,2.4rem)] font-normal leading-tight tracking-[-0.06em] text-[#F2F0E8]">
+              <h3 className="mt-6 text-[clamp(1.55rem,7vw,2.4rem)] font-normal leading-tight tracking-[-0.055em] text-[#F2F0E8] sm:mt-8 sm:tracking-[-0.06em]">
                 {card.title}
               </h3>
 
-              <p className="mt-7 line-clamp-3 text-base leading-relaxed text-white/38">
+              <p className="mt-5 line-clamp-4 text-sm leading-relaxed text-white/42 sm:mt-7 sm:line-clamp-3 sm:text-base sm:text-white/38">
                 {card.desc}
               </p>
 
-              <div className="mt-7 flex flex-wrap gap-3">
+              <div className="mt-6 flex flex-wrap gap-2 sm:mt-7 sm:gap-3">
                 {card.tags.map((tag) => (
-                  <span key={tag} className="rounded-xl border border-white/10 px-4 py-2 text-sm text-white/34">
+                  <span key={tag} className="rounded-xl border border-white/10 px-3 py-1.5 text-xs text-white/34 sm:px-4 sm:py-2 sm:text-sm">
                     {tag}
                   </span>
                 ))}
               </div>
 
-              <span className="mt-auto pt-9 text-base font-medium text-[#C767FF] transition-colors group-hover:text-white">
-                查看项目 <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
+              <span className="mt-auto pt-8 text-sm font-medium text-[#C767FF] transition-colors group-hover:text-white sm:pt-9 sm:text-base">
+                查看项目 <span className="inline-block transition-transform group-hover:translate-x-0.5">→</span>
               </span>
             </div>
           </a>
@@ -523,7 +523,7 @@ export function CtaFooter() {
                 key={contact.label}
                 href={contact.href}
                 className={[
-                  'group flex min-h-28 items-center gap-5 rounded-[18px] border px-6 text-left shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-md transition-all duration-300 hover:-translate-y-1',
+                  'group flex min-h-28 items-center gap-5 rounded-[18px] border px-6 text-left shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5',
                   contact.featured
                     ? 'border-[#AE27DE]/44 bg-[#AE27DE]/18 hover:bg-[#AE27DE]/24'
                     : 'border-white/10 bg-white/[0.055] hover:border-[#AE27DE]/30 hover:bg-white/[0.08]',
@@ -536,7 +536,7 @@ export function CtaFooter() {
                   <span className="block text-sm text-white/38">{contact.label}</span>
                   <span className="mt-1 block break-all text-base font-medium text-white/74">{contact.value}</span>
                 </span>
-                <ArrowRight className="size-5 shrink-0 text-[#AE27DE] transition-transform group-hover:translate-x-1" strokeWidth={1.8} />
+                <ArrowRight className="size-5 shrink-0 text-[#AE27DE] transition-transform group-hover:translate-x-0.5" strokeWidth={1.8} />
               </a>
             )
           })}

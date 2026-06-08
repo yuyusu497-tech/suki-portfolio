@@ -3,13 +3,11 @@ import {
   ArrowLeft,
   BarChart3,
   Database,
-  ExternalLink,
   FileSpreadsheet,
   KeyRound,
   LineChart,
   MessagesSquare,
   PackageSearch,
-  ShieldCheck,
 } from 'lucide-react'
 
 const tools = [
@@ -46,25 +44,11 @@ export default function ReviewAnalyzerPage() {
             返回作品集
           </Link>
 
-          <a
-            href="https://github.com/mguozhen/voc-amazon-reviews"
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex h-12 items-center gap-2 rounded-full border border-[#F5A524]/34 bg-[#F5A524]/12 px-5 text-sm text-[#FFD37A] transition-all duration-300 hover:bg-[#F5A524]/18 hover:text-white"
-          >
-            GitHub
-            <ExternalLink className="size-4" strokeWidth={1.8} />
-          </a>
         </div>
 
         <section className="grid min-h-[calc(100vh-7rem)] gap-10 py-12 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:py-16">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#F5A524]/40 bg-[#F5A524]/13 px-4 py-2 text-xs uppercase tracking-[0.2em] text-[#FFD37A]">
-              <ShieldCheck className="size-4" strokeWidth={1.7} />
-              Installed locally
-            </div>
-
-            <h1 className="mt-7 text-[clamp(3rem,7vw,6.9rem)] font-semibold leading-[0.9] tracking-[-0.08em]">
+            <h1 className="text-[clamp(3rem,7vw,6.9rem)] font-semibold leading-[0.9] tracking-[-0.08em]">
               VOC Amazon
               <br />
               Review Analyzer
