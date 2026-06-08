@@ -1,3 +1,6 @@
+'use client'
+
+import { useMemo, useState } from 'react'
 import { ArrowLeft, ArrowRight, BookOpenText, Mail, MessageCircle } from 'lucide-react'
 
 const BASE = 'https://www.lu78.art'
@@ -333,12 +336,12 @@ const WORK_CARDS = [
     tags: ['Shopify', '后台工具', 'Vibe Coding'],
   },
   {
-    href: '#showcase/city-ops-dashboard',
+    href: '/mobile-channel-monitoring',
     category: '可视化作品',
-    title: '数智城投可视化大屏',
-    desc: '将集团营收与各子公司核心数据整合为管理层决策界面，用数据层级、空间布局和视觉秩序提升经营信息可读性。',
+    title: '移动渠道检测平台',
+    desc: '围绕移动渠道应用管理与检测流程，梳理项目概况、产品架构、功能模块和后台页面展示，让复杂平台能力以清晰的视觉层级呈现。',
     cover: `${BASE}/assets/showcases/form-design/cover.webp`,
-    tags: ['数据大屏', '城市服务', '可视化'],
+    tags: ['移动检测', '渠道管理', '可视化'],
   },
   {
     href: '#showcase/ccb-channel-upgrade',
@@ -350,9 +353,22 @@ const WORK_CARDS = [
   },
 ]
 
-const WORK_FILTERS = ['全部', 'Vibe Coding', 'B端作品', 'AI+B端作品', 'APP设计作品', '可视化作品', '视觉平面作品', 'AI作品']
+const WORK_FILTERS = ['全部', ...Array.from(new Set(WORK_CARDS.map((card) => card.category)))]
 
 export function CreativeWorkGrid() {
+  const [activeFilter, setActiveFilter] = useState('全部')
+  const visibleCards = useMemo(
+    () => (activeFilter === '全部' ? WORK_CARDS : WORK_CARDS.filter((card) => card.category === activeFilter)),
+    [activeFilter],
+  )
+
+  const selectFilter = (filter: string) => {
+    setActiveFilter(filter)
+    window.requestAnimationFrame(() => {
+      document.getElementById('features-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    })
+  }
+
   return (
     <div id="portfolio" className="relative mx-auto max-w-[1680px] px-6 pt-3 pb-32 md:pt-4">
       <div className="pointer-events-none absolute left-1/2 top-0 -z-10 h-[520px] w-[820px] -translate-x-1/2 rounded-full bg-[#AE27DE]/18 blur-[120px]" />
@@ -369,9 +385,11 @@ export function CreativeWorkGrid() {
           <button
             key={filter}
             type="button"
+            aria-pressed={activeFilter === filter}
+            onClick={() => selectFilter(filter)}
             className={[
               'h-14 rounded-full border px-7 text-base transition-all duration-300 md:h-16 md:px-8 md:text-lg',
-              index === 0
+              activeFilter === filter
                 ? 'border-[#AE27DE]/70 bg-[#AE27DE]/14 text-[#C767FF] shadow-[0_0_34px_rgba(174,39,222,0.25)]'
                 : 'border-white/12 bg-white/[0.025] text-white/48 hover:border-[#AE27DE]/42 hover:text-white/78',
             ].join(' ')}
@@ -382,7 +400,7 @@ export function CreativeWorkGrid() {
       </div>
 
       <div id="features-grid" className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-3">
-        {WORK_CARDS.map((card) => (
+        {visibleCards.map((card) => (
           <a
             key={card.href}
             href={card.href}
@@ -400,7 +418,21 @@ export function CreativeWorkGrid() {
             </div>
 
             <div className="flex flex-1 flex-col px-8 pb-8 pt-12">
-              <span className="inline-flex self-start rounded-full border border-[#AE27DE]/44 bg-[#AE27DE]/12 px-5 py-2 text-sm text-[#C767FF]">
+              <span
+                role="button"
+                tabIndex={0}
+                onClick={(event) => {
+                  event.preventDefault()
+                  selectFilter(card.category)
+                }}
+                onKeyDown={(event) => {
+                  if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault()
+                    selectFilter(card.category)
+                  }
+                }}
+                className="inline-flex self-start rounded-full border border-[#AE27DE]/44 bg-[#AE27DE]/12 px-5 py-2 text-sm text-[#C767FF] transition-colors hover:border-[#AE27DE]/70 hover:bg-[#AE27DE]/18"
+              >
                 {card.category}
               </span>
 

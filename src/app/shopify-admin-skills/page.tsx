@@ -62,7 +62,7 @@ export default function ShopifyAdminSkillsPage() {
             </h1>
 
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/50">
-              已安装到本地 agent skills：覆盖商品、营销、客服、履约、财务、退货与订单智能分析。它不是一个独立网页应用，而是一组让 agent 操作 Shopify 后台的工作流能力。
+              覆盖商品、营销、客服、履约、财务、退货与订单智能分析。它不是一个独立网页应用，而是一组让agent操作Shopify后台的工作流能力。
             </p>
 
             <div className="mt-10 grid max-w-xl gap-3 sm:grid-cols-3">
@@ -99,12 +99,6 @@ export default function ShopifyAdminSkillsPage() {
                 className="absolute right-8 top-8 h-auto w-28 opacity-72"
                 draggable={false}
               />
-              <div className="absolute inset-x-8 bottom-8">
-                <p className="text-sm uppercase tracking-[0.22em] text-[#B8F36B]">Local path</p>
-                <code className="mt-4 block rounded-2xl border border-white/10 bg-black/36 px-4 py-4 text-sm leading-relaxed text-white/62">
-                  .agents/skills/shopify-admin-skills
-                </code>
-              </div>
             </div>
 
             <div className="mt-5 rounded-[22px] border border-white/10 bg-black/20 p-5">
